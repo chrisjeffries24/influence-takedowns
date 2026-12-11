@@ -1,0 +1,788 @@
+{
+ "entries": 943,
+ "bulletins": 27,
+ "youtube_channels": 435844,
+ "q1": {
+  "entries_with_channels": 814,
+  "median": 28.0,
+  "mean": 535.4,
+  "top10_share": 0.2173,
+  "top10": [
+   [
+    "2021Q4",
+    "China",
+    15368
+   ],
+   [
+    "2025Q1",
+    "China",
+    11697
+   ],
+   [
+    "2024Q4",
+    "China",
+    10291
+   ],
+   [
+    "2026Q3",
+    "Indonesia",
+    10134
+   ],
+   [
+    "2023Q2",
+    "China",
+    9599
+   ],
+   [
+    "2024Q3",
+    "China",
+    7767
+   ],
+   [
+    "2022Q4",
+    "China",
+    7599
+   ],
+   [
+    "2020Q4",
+    "China",
+    7479
+   ],
+   [
+    "2023Q3",
+    "China",
+    7467
+   ],
+   [
+    "2024Q3",
+    "Russia",
+    7319
+   ]
+  ],
+  "entries_under_50": 507,
+  "entries_over_1000": 98
+ },
+ "q2": {
+  "by_country": [
+   [
+    "China",
+    113,
+    306172
+   ],
+   [
+    "Russia",
+    311,
+    56393
+   ],
+   [
+    "Indonesia",
+    21,
+    27538
+   ],
+   [
+    "Azerbaijan",
+    38,
+    25170
+   ],
+   [
+    "(not stated)",
+    120,
+    5351
+   ],
+   [
+    "India",
+    37,
+    5234
+   ],
+   [
+    "Turkey",
+    14,
+    1122
+   ],
+   [
+    "Pakistan",
+    16,
+    1052
+   ],
+   [
+    "United States",
+    12,
+    861
+   ],
+   [
+    "Mexico",
+    8,
+    812
+   ],
+   [
+    "Iran",
+    76,
+    758
+   ],
+   [
+    "Ukraine",
+    10,
+    564
+   ],
+   [
+    "Cambodia",
+    1,
+    397
+   ],
+   [
+    "Brazil",
+    6,
+    366
+   ],
+   [
+    "Uzbekistan",
+    3,
+    336
+   ],
+   [
+    "France",
+    6,
+    333
+   ],
+   [
+    "Myanmar",
+    13,
+    262
+   ],
+   [
+    "Bangladesh",
+    4,
+    251
+   ],
+   [
+    "Hungary",
+    3,
+    194
+   ],
+   [
+    "Philippines",
+    3,
+    183
+   ],
+   [
+    "Taiwan",
+    3,
+    164
+   ],
+   [
+    "Thailand",
+    3,
+    133
+   ],
+   [
+    "Armenia",
+    2,
+    130
+   ],
+   [
+    "Serbia",
+    3,
+    125
+   ],
+   [
+    "Sudan",
+    5,
+    118
+   ],
+   [
+    "Chile",
+    1,
+    110
+   ],
+   [
+    "Egypt",
+    4,
+    108
+   ],
+   [
+    "Ecuador",
+    2,
+    96
+   ],
+   [
+    "Venezuela",
+    3,
+    93
+   ],
+   [
+    "Vietnam",
+    5,
+    90
+   ],
+   [
+    "Spain",
+    2,
+    89
+   ],
+   [
+    "Japan",
+    1,
+    89
+   ],
+   [
+    "Nicaragua",
+    1,
+    86
+   ],
+   [
+    "Romania",
+    6,
+    80
+   ],
+   [
+    "Canada",
+    3,
+    73
+   ],
+   [
+    "Ghana",
+    3,
+    69
+   ],
+   [
+    "United Kingdom",
+    4,
+    65
+   ],
+   [
+    "Albania",
+    3,
+    63
+   ],
+   [
+    "Nigeria",
+    3,
+    60
+   ],
+   [
+    "Poland",
+    5,
+    59
+   ],
+   [
+    "Colombia",
+    2,
+    51
+   ],
+   [
+    "Denmark",
+    1,
+    45
+   ],
+   [
+    "Iraq",
+    2,
+    44
+   ],
+   [
+    "Afghanistan",
+    1,
+    40
+   ],
+   [
+    "Belarus",
+    5,
+    39
+   ],
+   [
+    "Ethiopia",
+    2,
+    36
+   ],
+   [
+    "Hong Kong",
+    1,
+    35
+   ],
+   [
+    "Argentina",
+    5,
+    33
+   ],
+   [
+    "Israel",
+    10,
+    33
+   ],
+   [
+    "Cameroon",
+    2,
+    33
+   ],
+   [
+    "Palestine",
+    2,
+    25
+   ],
+   [
+    "Switzerland",
+    1,
+    25
+   ],
+   [
+    "Germany",
+    4,
+    24
+   ],
+   [
+    "Moldova",
+    3,
+    21
+   ],
+   [
+    "Slovakia",
+    3,
+    17
+   ],
+   [
+    "Algeria",
+    1,
+    15
+   ],
+   [
+    "Morocco",
+    4,
+    13
+   ],
+   [
+    "Lithuania",
+    1,
+    13
+   ],
+   [
+    "Latin America",
+    1,
+    12
+   ],
+   [
+    "Donbass region",
+    1,
+    12
+   ],
+   [
+    "Yemen",
+    1,
+    8
+   ],
+   [
+    "Jordan",
+    1,
+    7
+   ],
+   [
+    "Kyrgyzstan",
+    1,
+    6
+   ],
+   [
+    "El Salvador",
+    1,
+    3
+   ],
+   [
+    "Uganda",
+    1,
+    3
+   ],
+   [
+    "Togo",
+    2,
+    2
+   ],
+   [
+    "Costa Rica",
+    1,
+    0
+   ],
+   [
+    "North Macedonia",
+    1,
+    0
+   ],
+   [
+    "Italy",
+    1,
+    0
+   ],
+   [
+    "Kuwait",
+    1,
+    0
+   ],
+   [
+    "Kenya",
+    1,
+    0
+   ],
+   [
+    "Czech Republic",
+    1,
+    0
+   ],
+   [
+    "Bulgaria",
+    1,
+    0
+   ]
+  ],
+  "china_russia_share_of_channels": 0.8319,
+  "china_share": 0.7025,
+  "russia_share": 0.1294,
+  "countries_named": 72
+ },
+ "q3": {
+  "2020": {
+   "entries": 43,
+   "not_stated": 3,
+   "not_stated_channels": 86
+  },
+  "2021": {
+   "entries": 70,
+   "not_stated": 1,
+   "not_stated_channels": 2
+  },
+  "2022": {
+   "entries": 78,
+   "not_stated": 1,
+   "not_stated_channels": 3
+  },
+  "2023": {
+   "entries": 95,
+   "not_stated": 1,
+   "not_stated_channels": 4
+  },
+  "2024": {
+   "entries": 136,
+   "not_stated": 5,
+   "not_stated_channels": 4
+  },
+  "2025": {
+   "entries": 179,
+   "not_stated": 4,
+   "not_stated_channels": 156
+  },
+  "2026": {
+   "entries": 342,
+   "not_stated": 105,
+   "not_stated_channels": 5096
+  }
+ },
+ "q4": {
+  "2020": {
+   "quarters": 4,
+   "entries": 43,
+   "channels": 21146,
+   "channels_without_biggest_china_entry_per_quarter": 10509,
+   "domains_blocked": 0,
+   "ads_accounts": 9,
+   "median_channels_per_entry": 16
+  },
+  "2021": {
+   "quarters": 4,
+   "entries": 70,
+   "channels": 35663,
+   "channels_without_biggest_china_entry_per_quarter": 15117,
+   "domains_blocked": 42,
+   "ads_accounts": 16,
+   "median_channels_per_entry": 9.5
+  },
+  "2022": {
+   "quarters": 4,
+   "entries": 78,
+   "channels": 55914,
+   "channels_without_biggest_china_entry_per_quarter": 29987,
+   "domains_blocked": 195,
+   "ads_accounts": 43,
+   "median_channels_per_entry": 14.5
+  },
+  "2023": {
+   "quarters": 4,
+   "entries": 95,
+   "channels": 71459,
+   "channels_without_biggest_china_entry_per_quarter": 43678,
+   "domains_blocked": 166,
+   "ads_accounts": 13,
+   "median_channels_per_entry": 40.0
+  },
+  "2024": {
+   "quarters": 4,
+   "entries": 136,
+   "channels": 103847,
+   "channels_without_biggest_china_entry_per_quarter": 76552,
+   "domains_blocked": 1298,
+   "ads_accounts": 32,
+   "median_channels_per_entry": 37.0
+  },
+  "2025": {
+   "quarters": 4,
+   "entries": 179,
+   "channels": 72146,
+   "channels_without_biggest_china_entry_per_quarter": 44093,
+   "domains_blocked": 736,
+   "ads_accounts": 45,
+   "median_channels_per_entry": 29
+  },
+  "2026": {
+   "quarters": 3,
+   "entries": 342,
+   "channels": 75669,
+   "channels_without_biggest_china_entry_per_quarter": 61874,
+   "domains_blocked": 220,
+   "ads_accounts": 17,
+   "median_channels_per_entry": 30.0
+  }
+ },
+ "q5": {
+  "China": 26,
+  "Russia": 25,
+  "Iran": 24,
+  "Azerbaijan": 17,
+  "India": 8,
+  "Turkey": 7,
+  "quarters_total": 27,
+  "ongoing_entries": 124,
+  "ongoing_china_share": 0.629
+ },
+ "q6": {
+  "Ukraine": {
+   "entries": 153,
+   "channels": 46078
+  },
+  "United States": {
+   "entries": 57,
+   "channels": 1269
+  },
+  "West / NATO / EU / Europe / France": {
+   "entries": 51,
+   "channels": 8921
+  },
+  "A government or politicians (attributed country not Russia or China)": {
+   "entries": 46,
+   "channels": 31925
+  },
+  "entries_with_critical_of_text": 385
+ },
+ "languages_top": [
+  [
+   "English",
+   277
+  ],
+  [
+   "Russian",
+   216
+  ],
+  [
+   "Chinese",
+   97
+  ],
+  [
+   "French",
+   87
+  ],
+  [
+   "Arabic",
+   73
+  ],
+  [
+   "Spanish",
+   69
+  ],
+  [
+   "German",
+   59
+  ],
+  [
+   "Azerbaijani",
+   49
+  ],
+  [
+   "Ukrainian",
+   37
+  ],
+  [
+   "Farsi",
+   35
+  ],
+  [
+   "Romanian",
+   33
+  ],
+  [
+   "Indonesian",
+   31
+  ]
+ ],
+ "languages_distinct": 90,
+ "q7": {
+  "published_before_quarter_ended": [
+   "2020Q3",
+   "2020Q4",
+   "2021Q2",
+   "2021Q4",
+   "2022Q1",
+   "2024Q1",
+   "2024Q2",
+   "2024Q3",
+   "2024Q4"
+  ],
+  "updated_date_earlier_than_published_date": [
+   "2023Q1",
+   "2024Q4",
+   "2026Q1",
+   "2026Q2"
+  ],
+  "updated_after_publication_days": [
+   [
+    "2020Q3",
+    31
+   ],
+   [
+    "2020Q4",
+    70
+   ],
+   [
+    "2021Q2",
+    64
+   ],
+   [
+    "2021Q4",
+    67
+   ],
+   [
+    "2022Q1",
+    73
+   ],
+   [
+    "2022Q4",
+    359
+   ],
+   [
+    "2023Q3",
+    34
+   ],
+   [
+    "2024Q1",
+    124
+   ],
+   [
+    "2024Q2",
+    111
+   ],
+   [
+    "2024Q3",
+    124
+   ]
+  ],
+  "since_2025Q1_days_after_quarter_end": [
+   [
+    "2025Q1",
+    45
+   ],
+   [
+    "2025Q3",
+    44
+   ],
+   [
+    "2025Q4",
+    29
+   ],
+   [
+    "2026Q1",
+    38
+   ],
+   [
+    "2026Q2",
+    31
+   ],
+   [
+    "2026Q3",
+    30
+   ]
+  ],
+  "bulletins_without_published_date": [
+   "2025Q2"
+  ],
+  "latest_published_quarter": "2026Q3"
+ },
+ "exploratory": {
+  "entry_share": {
+   "Russia": [
+    311,
+    0.3298
+   ],
+   "China": [
+    113,
+    0.1198
+   ],
+   "Iran": [
+    76,
+    0.0806
+   ],
+   "Azerbaijan": [
+    38,
+    0.0403
+   ],
+   "India": [
+    37,
+    0.0392
+   ]
+  },
+  "median_channels_per_entry": {
+   "China": 2150,
+   "Russia": 13,
+   "Iran": 5,
+   "Azerbaijan": 292.0,
+   "India": 88
+  },
+  "spam_wording": {
+   "entries": 45,
+   "all_china": true,
+   "channels": 168689,
+   "share_of_all_channels": 0.387,
+   "quarters": [
+    "2020Q2",
+    "2020Q3",
+    "2020Q4",
+    "2021Q1",
+    "2021Q2",
+    "2021Q3",
+    "2021Q4",
+    "2022Q1",
+    "2022Q2",
+    "2022Q3",
+    "2022Q4",
+    "2023Q1",
+    "2023Q2",
+    "2023Q3",
+    "2023Q4",
+    "2024Q3",
+    "2025Q1"
+   ]
+  },
+  "china_entries_1000_plus": {
+   "entries": 70,
+   "share_of_china_channels": 0.9829
+  },
+  "entries_mentioning_engagement_views_followers": 2,
+  "quarters_without_china": [
+   "2020Q1"
+  ],
+  "quarters_without_russia": [
+   "2020Q1",
+   "2020Q3"
+  ],
+  "not_stated_2020_2025": [
+   15,
+   601
+  ],
+  "not_stated_2026": [
+   105,
+   342
+  ]
+ }
+}

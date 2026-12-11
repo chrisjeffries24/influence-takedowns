@@ -1,0 +1,454 @@
+{
+ "user_agent": "influence-takedown-study/1.0 (research; reads public bulletins; respects robots.txt)",
+ "robots_status": 200,
+ "requests": [
+  {
+   "quarter": "2020Q1",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q1-2020/",
+   "status": 200,
+   "bytes": 415107,
+   "fetched": "2026-12-11T21:37:12Z",
+   "sha256": "3ab65d0cc35135b9643c0faf1c0e22418ef64d9040686f7bf758e65645c6dc2c"
+  },
+  {
+   "quarter": "2020Q1",
+   "url": "https://blog.google/security/influence-operations-bulletin-q1-2020/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:37:16Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2020Q2",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q2-2020/",
+   "status": 200,
+   "bytes": 416664,
+   "fetched": "2026-12-11T21:37:20Z",
+   "sha256": "13159e027f79d965b8f324bf9717b432b3439355114efbb75bce592cf2156064"
+  },
+  {
+   "quarter": "2020Q2",
+   "url": "https://blog.google/security/influence-operations-bulletin-q2-2020/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:37:23Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2020Q3",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q3-2020/",
+   "status": 200,
+   "bytes": 415579,
+   "fetched": "2026-12-11T21:37:27Z",
+   "sha256": "b924d86e0a3b197e7e6662df4a0429b9cf03135106811368dc45e546d48d877a"
+  },
+  {
+   "quarter": "2020Q3",
+   "url": "https://blog.google/security/influence-operations-bulletin-q3-2020/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:37:31Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2020Q4",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/",
+   "status": 200,
+   "bytes": 420666,
+   "fetched": "2026-12-11T21:37:34Z",
+   "sha256": "4c68e9b21179a708d9e207eb132ef7a56368ac09282716e0b1391b43170907b5"
+  },
+  {
+   "quarter": "2020Q4",
+   "url": "https://blog.google/security/influence-operations-bulletin-q4-2020/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:37:38Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2021Q1",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/",
+   "status": 200,
+   "bytes": 420107,
+   "fetched": "2026-12-11T21:37:42Z",
+   "sha256": "1f7d3b8e82ec136453c71cfa117a3c8bca6e73bd6644748ba4dd1b352deb1bd3"
+  },
+  {
+   "quarter": "2021Q1",
+   "url": "https://blog.google/security/influence-operations-bulletin-q1-2021/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:37:46Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2021Q2",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/",
+   "status": 200,
+   "bytes": 418978,
+   "fetched": "2026-12-11T21:37:49Z",
+   "sha256": "53133dd100b8fbfb3131e2095c0fc46d53932bbb0d7e698278676506c28fdd16"
+  },
+  {
+   "quarter": "2021Q2",
+   "url": "https://blog.google/security/influence-operations-bulletin-q2-2021/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:37:53Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2021Q3",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/",
+   "status": 200,
+   "bytes": 421306,
+   "fetched": "2026-12-11T21:37:57Z",
+   "sha256": "e2d0c63caab33a7361ffc45e53803a1e02dbd0430c9c37f130e47919fe7c35ff"
+  },
+  {
+   "quarter": "2021Q3",
+   "url": "https://blog.google/security/influence-operations-bulletin-q3-2021/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:38:00Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2021Q4",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/",
+   "status": 200,
+   "bytes": 422264,
+   "fetched": "2026-12-11T21:38:04Z",
+   "sha256": "747a13fd10167f1baa6f7f6c0512e7422120f0749fb5d546e757dd3760301bab"
+  },
+  {
+   "quarter": "2021Q4",
+   "url": "https://blog.google/security/influence-operations-bulletin-q4-2021/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:38:08Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2022Q1",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/",
+   "status": 200,
+   "bytes": 423047,
+   "fetched": "2026-12-11T21:38:12Z",
+   "sha256": "957e48bc6a03cdfb33d59e34be6da28e40c74e3df87e32f745c364502d5cdbfb"
+  },
+  {
+   "quarter": "2022Q1",
+   "url": "https://blog.google/security/influence-operations-bulletin-q1-2022/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:38:16Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2022Q2",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q2-2022/",
+   "status": 200,
+   "bytes": 417413,
+   "fetched": "2026-12-11T21:38:19Z",
+   "sha256": "a5ab7b917804e9474adf533c8391d508d145b3be8526b8a5d367aac5d31867cd"
+  },
+  {
+   "quarter": "2022Q2",
+   "url": "https://blog.google/security/influence-operations-bulletin-q2-2022/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:38:24Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2022Q3",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/",
+   "status": 200,
+   "bytes": 418717,
+   "fetched": "2026-12-11T21:38:27Z",
+   "sha256": "ad6aa3947136829e4b34e7c8b2927ec1bd886ce40e38fdd8246394573ed1c8c6"
+  },
+  {
+   "quarter": "2022Q3",
+   "url": "https://blog.google/security/influence-operations-bulletin-q3-2022/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:38:31Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2022Q4",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/",
+   "status": 200,
+   "bytes": 420794,
+   "fetched": "2026-12-11T21:38:35Z",
+   "sha256": "fb7fed10e74d16ac9381d81a0277df4e6ae7a68cb42de6d9b8721d7715eaeeb9"
+  },
+  {
+   "quarter": "2022Q4",
+   "url": "https://blog.google/security/influence-operations-bulletin-q4-2022/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:38:39Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2023Q1",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/",
+   "status": 200,
+   "bytes": 418637,
+   "fetched": "2026-12-11T21:38:42Z",
+   "sha256": "a96504848df0df7a3e6b4d8be7e60beed91e62e5af08a5906d5942b5a08da9f6"
+  },
+  {
+   "quarter": "2023Q1",
+   "url": "https://blog.google/security/influence-operations-bulletin-q1-2023/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:38:46Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2023Q2",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/",
+   "status": 200,
+   "bytes": 420341,
+   "fetched": "2026-12-11T21:38:50Z",
+   "sha256": "db82226dbe43e8f14017f1e28af0048630dd05582607aeb32376ccd616354b05"
+  },
+  {
+   "quarter": "2023Q2",
+   "url": "https://blog.google/security/influence-operations-bulletin-q2-2023/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:38:54Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2023Q3",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/",
+   "status": 200,
+   "bytes": 419034,
+   "fetched": "2026-12-11T21:38:57Z",
+   "sha256": "224ee0272c1f26e4fd5913c155069732e13ca59a666bcc6959df29f5a28d7140"
+  },
+  {
+   "quarter": "2023Q3",
+   "url": "https://blog.google/security/influence-operations-bulletin-q3-2023/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:39:02Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2023Q4",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/",
+   "status": 200,
+   "bytes": 429238,
+   "fetched": "2026-12-11T21:39:05Z",
+   "sha256": "15ea49b0b3a0feef9a30fe172f5c92f9a60c247e8553245b12c733a160683cfe"
+  },
+  {
+   "quarter": "2023Q4",
+   "url": "https://blog.google/security/influence-operations-bulletin-q4-2023/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:39:09Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2024Q1",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/",
+   "status": 200,
+   "bytes": 428773,
+   "fetched": "2026-12-11T21:39:13Z",
+   "sha256": "40e4c24a3c7313c840591397a014583a7b6e3fcd93121ff4cd62bacee5b869c6"
+  },
+  {
+   "quarter": "2024Q1",
+   "url": "https://blog.google/security/influence-operations-bulletin-q1-2024/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:39:16Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2024Q2",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/",
+   "status": 200,
+   "bytes": 420557,
+   "fetched": "2026-12-11T21:39:20Z",
+   "sha256": "5285adddaf7c8c21cff8a8289f7624c66c2a3acca2925be45bb92b9b46113daf"
+  },
+  {
+   "quarter": "2024Q2",
+   "url": "https://blog.google/security/influence-operations-bulletin-q2-2024/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:39:24Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2024Q3",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/",
+   "status": 200,
+   "bytes": 439387,
+   "fetched": "2026-12-11T21:39:28Z",
+   "sha256": "0c4bde801ba200a750b5f9a7bf75aaf5e61034f095590a96aa44a7c99ba2b688"
+  },
+  {
+   "quarter": "2024Q3",
+   "url": "https://blog.google/security/influence-operations-bulletin-q3-2024/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:39:32Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2024Q4",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/",
+   "status": 200,
+   "bytes": 435127,
+   "fetched": "2026-12-11T21:39:35Z",
+   "sha256": "66ca81dcbce27f8f102fc1c96228bf18376c92ec936d1764ee01e3c93a8fdd05"
+  },
+  {
+   "quarter": "2024Q4",
+   "url": "https://blog.google/security/influence-operations-bulletin-q4-2024/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:39:39Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2025Q1",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/",
+   "status": 200,
+   "bytes": 437547,
+   "fetched": "2026-12-11T21:39:43Z",
+   "sha256": "5fdd941f8bb3d50ff0ed272e4b131b69170a7c4f32f69b6ffec405dee8085457"
+  },
+  {
+   "quarter": "2025Q1",
+   "url": "https://blog.google/security/influence-operations-bulletin-q1-2025/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:39:46Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2025Q2",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/",
+   "status": 200,
+   "bytes": 421239,
+   "fetched": "2026-12-11T21:39:50Z",
+   "sha256": "378da4644ed3ac988d2d225be498f045a5b0d4335a0ca1598e60ebb2434e14c0"
+  },
+  {
+   "quarter": "2025Q2",
+   "url": "https://blog.google/security/influence-operations-bulletin-q2-2025/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:39:53Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2025Q3",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/",
+   "status": 200,
+   "bytes": 429896,
+   "fetched": "2026-12-11T21:39:57Z",
+   "sha256": "28ce9945c28e2b22e7753fbdadbdc14ae22c2c5463c6eec5567c29951f98dae3"
+  },
+  {
+   "quarter": "2025Q3",
+   "url": "https://blog.google/security/influence-operations-bulletin-q3-2025/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:40:01Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2025Q4",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/",
+   "status": 200,
+   "bytes": 427142,
+   "fetched": "2026-12-11T21:40:04Z",
+   "sha256": "7b3e607b308c1556675475efa06d352c8b6f256dcffa1d7d93512b0603da3259"
+  },
+  {
+   "quarter": "2025Q4",
+   "url": "https://blog.google/security/influence-operations-bulletin-q4-2025/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:40:08Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2026Q1",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q1-2026/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:40:12Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2026Q1",
+   "url": "https://blog.google/security/influence-operations-bulletin-q1-2026/",
+   "status": 200,
+   "bytes": 377820,
+   "fetched": "2026-12-11T21:40:16Z",
+   "sha256": "bdbb403f5e3745aee6b0faeb6bc04b267a40123daa39dcd9d1ec1d1a547e6474"
+  },
+  {
+   "quarter": "2026Q2",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q2-2026/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:40:20Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2026Q2",
+   "url": "https://blog.google/security/influence-operations-bulletin-q2-2026/",
+   "status": 200,
+   "bytes": 407018,
+   "fetched": "2026-12-11T21:40:23Z",
+   "sha256": "31bafa6212bf10446d66749c9c9a2993f4da248f878a1dffd3852f682c000c30"
+  },
+  {
+   "quarter": "2026Q3",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q3-2026/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:40:27Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2026Q3",
+   "url": "https://blog.google/security/influence-operations-bulletin-q3-2026/",
+   "status": 200,
+   "bytes": 375909,
+   "fetched": "2026-12-11T21:40:31Z",
+   "sha256": "2672794a982f9fbaa6e8539cc0a2ffaf6f0e33eae3d154eab44cbe08bd3d6522"
+  },
+  {
+   "quarter": "2026Q4",
+   "url": "https://blog.google/threat-analysis-group/tag-bulletin-q4-2026/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:40:34Z",
+   "sha256": null
+  },
+  {
+   "quarter": "2026Q4",
+   "url": "https://blog.google/security/influence-operations-bulletin-q4-2026/",
+   "status": 404,
+   "bytes": 0,
+   "fetched": "2026-12-11T21:40:38Z",
+   "sha256": null
+  }
+ ]
+}

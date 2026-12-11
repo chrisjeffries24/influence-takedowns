@@ -1,0 +1,944 @@
+quarter,year,month,n,youtube_channels,ads_accounts,blogger_blogs,domains_blocked,play_developer_accounts,gmail_accounts,other_assets,attributed_to,attributed_all,ongoing,languages,supportive_of,critical_of,text_len,spam_wording,mentions_engagement,url
+2020Q1,2020,January,1,3,0,0,0,0,0,0,Iran,Iran,1,,,,395,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2020/
+2020Q1,2020,February,2,82,1,0,0,0,0,0,Egypt,Egypt,0,,"Saudi Arabia, the UAE, Egypt, and Bahrain",Iran and Qatar,457,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2020/
+2020Q1,2020,March,3,11,3,0,0,0,0,1,India,India,0,,Qatar,,301,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2020/
+2020Q1,2020,March,4,68,0,0,0,1,0,0,,,0,,Turkey,the UAE and Yemen,308,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2020/
+2020Q1,2020,March,5,17,1,0,0,1,0,1,Egypt,Egypt,0,,"Saudi Arabia, the UAE, Egypt, and Bahrain",Iran and Qatar,398,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2020/
+2020Q1,2020,March,6,78,0,0,0,1,0,0,Serbia,Serbia,0,,,,281,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2020/
+2020Q1,2020,March,7,18,0,0,0,0,0,0,,,0,,,,48,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2020/
+2020Q2,2020,April,1,16,1,0,0,0,0,1,Iran,Iran,1,Arabic related to the U.S. response to COVID-19;content,,,476,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2020/
+2020Q2,2020,April,2,15,0,0,0,0,0,0,Russia,Russia,1,English;Russian,,,296,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2020/
+2020Q2,2020,April,3,7,0,0,0,0,0,0,Russia,Russia,1,Russian;German;Farsi,,,325,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2020/
+2020Q2,2020,April,4,186,0,0,0,0,0,0,China,China,1,,,,298,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2020/
+2020Q2,2020,April,5,3,0,0,0,0,0,0,Iran,Iran,1,Bosnian;Arabic,,,332,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2020/
+2020Q2,2020,May,6,1098,0,0,0,0,0,0,China,China,1,,,,300,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2020/
+2020Q2,2020,May,7,47,0,0,0,0,0,1,Russia,Russia,1,a coordinated manner primarily in Russian,,,350,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2020/
+2020Q2,2020,June,8,1312,0,0,0,0,0,0,China,China,1,,,,294,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2020/
+2020Q2,2020,June,9,17,0,0,0,0,0,0,Russia,Russia,1,,,,308,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2020/
+2020Q2,2020,June,10,0,1,0,0,3,0,0,,,0,,,,389,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2020/
+2020Q3,2020,July,1,7,1,0,0,0,0,0,Ecuador,Ecuador,0,Spanish,,,340,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2020/
+2020Q3,2020,July,2,299,0,0,0,0,0,0,China,China,1,Chinese,,,385,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2020/
+2020Q3,2020,August,3,1846,0,0,0,0,0,0,China,China,1,Chinese,,,431,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2020/
+2020Q3,2020,August,4,8,0,0,0,0,0,0,Yemen,Yemen,0,,,,272,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2020/
+2020Q3,2020,September,5,4,0,0,0,0,0,0,United States,United States,0,Spanish,,,291,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2020/
+2020Q3,2020,September,6,1628,0,0,0,0,0,0,China,China,1,English;Chinese,,,430,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2020/
+2020Q4,2020,October,1,12,0,0,0,0,0,0,Russia,Russia,1,Russian supporting the Russian military;criticizing U.S. military involvement in Japan. We received leads from Facebook,,,325,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,October,2,2,0,0,0,0,0,0,Myanmar,Myanmar,0,,,,317,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,October,3,35,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,,,,353,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,October,4,26,0,0,0,0,0,0,Russia,Russia,1,,,,413,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,October,5,2,0,0,0,0,0,0,Iran,Iran,1,Farsi;Arabic,,,218,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,October,6,7479,0,0,0,0,0,0,China,China,1,Chinese,,,465,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,November,7,10,0,0,0,0,0,0,Russia,Russia,1,Ukrainian,,,286,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,November,8,22,0,0,0,0,0,0,Indonesia,Indonesia,1,,,,205,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,November,9,2,0,0,0,0,0,0,Iran,Iran,1,Arabic,,,309,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,November,10,3,0,0,0,0,0,0,Iran,Iran,1,,,,303,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,November,11,9,0,0,0,0,0,0,Egypt,Egypt,0,,the Muslim Brotherhood,Israel and Saudi Arabia,307,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,November,12,6,0,0,0,0,0,0,Iran,Iran,1,Farsi;Dari,,,353,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,November,13,1,0,0,0,0,0,0,Myanmar,Myanmar,1,,,,312,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,November,14,3407,0,0,0,0,0,0,China,China,1,Chinese,,,488,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,December,15,1,1,0,0,0,0,0,Russia,Russia,1,,,,230,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,December,16,0,0,0,0,0,0,0,Argentina,Argentina,0,Spanish,,,206,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,December,17,5,0,0,0,0,0,0,Russia,Russia,1,Arabic,,,309,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,December,18,3,0,0,0,0,0,0,France,France,0,French,the French government,the Russian government,377,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,December,19,34,0,0,0,0,0,0,Myanmar,Myanmar,1,,,,277,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2020Q4,2020,December,20,3317,0,0,0,0,0,0,China,China,1,Chinese,,,508,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2020/
+2021Q1,2021,January,1,4,1,0,0,0,0,0,Ukraine,Ukraine,1,,,,293,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,January,2,0,0,0,0,0,0,0,Morocco,Morocco,0,Arabic,,,267,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,January,3,5,0,0,0,0,0,0,Brazil,Brazil,0,,,,352,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,January,4,6,0,0,0,0,0,0,Kyrgyzstan,Kyrgyzstan,0,,,,331,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,January,5,0,3,0,0,0,0,0,Egypt,Egypt,0,,the Russian government across several countries in the Middle East,,287,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,January,6,1,0,0,0,0,0,0,Russia,Russia,1,,,,196,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,January,7,1,2,0,0,0,0,0,Russia,Russia,1,,,,294,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,January,8,5,0,0,0,0,0,0,Russia,Russia,1,,,,236,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,January,9,2,1,0,0,0,0,0,Russia,Russia,1,,,,251,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,January,10,2,0,0,0,0,0,0,Russia,Russia,1,,,,247,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,January,11,3,0,0,0,0,0,0,Iran,Iran,1,English;was amplifying narratives on regional topics such as Israel;the Nagorno Karabakh conflict;the war in Yemen. We received leads from FireEye,,,355,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,January,12,2946,0,0,0,0,0,0,China,China,1,Chinese,,,498,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,February,13,5,0,0,0,0,0,0,Iran,Iran,1,,,,338,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,February,14,5,0,0,0,0,0,0,Russia,Russia,1,,,,291,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,February,15,938,0,0,0,0,0,0,China,China,1,Chinese,,,494,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,March,16,13,0,0,0,0,0,0,Morocco,Morocco,0,Arabic,Morocco’s government and discussed issues related to regional intelligence agencies as well as Moroccan ownership of the Western Sahara region,,400,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,March,17,3,0,0,0,0,0,0,Russia,Russia,1,Russian;French;German;English;Spanish,,,317,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,March,18,34,0,0,0,0,0,0,Russia,Russia,1,Russian,,,232,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,March,19,33,2,0,0,0,0,0,Myanmar,Myanmar,1,Burmese,,,232,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q1,2021,March,20,682,2,0,0,0,0,0,China,China,1,Chinese,,,445,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2021/
+2021Q2,2021,April,1,3,0,0,0,0,0,0,El Salvador,El Salvador,0,,,,283,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,April,2,43,0,0,0,0,0,0,Albania,Albania,0,Farsi,Mojahedin-e Khalq,,294,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,April,3,728,0,0,0,0,0,0,China,China,1,Chinese,,,432,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,April,4,0,0,0,0,1,0,0,Myanmar,Myanmar,0,Burmese;English,the Myanmar Armed Forces,,264,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,May,5,57,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia’s government,,204,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,May,6,11,0,0,0,0,0,0,Russia,Russia,0,Russian,,,271,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,May,7,2,0,0,0,0,0,0,Russia,Russia,0,Russian,,,273,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,May,8,6,0,0,0,0,0,0,Iran,Iran,0,Bahasa Indonesia,,,212,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,May,9,0,0,0,3,0,0,0,Mexico,Mexico,0,Spanish,a number of local mayoral and gubernatorial candidates,,349,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,May,10,1015,0,0,0,0,0,0,China,China,1,Chinese,,,414,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,June,11,33,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani;Armenian,the Azerbaijani military,,313,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,June,12,17,0,0,1,0,0,0,Ukraine,Ukraine,0,Ukrainian,,,421,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,June,13,3,0,0,1,1,0,0,Russia,Russia,0,English;Russian;German;Italian;French;Spanish,"Russia’s positions on the military conflicts in Ukraine, the Middle East, and Central Asia",,425,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,June,14,15,0,0,0,0,0,0,Ethiopia,Ethiopia,0,Amahric,Prime Minister Abiy Ahmed and was critical of his opposition,,306,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,June,15,36,1,0,0,0,0,0,Pakistan,Pakistan,0,English;Urdu,,,437,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,June,16,123,0,0,0,0,0,0,Russia,Russia,0,Russian,,,222,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,June,17,9,0,0,0,0,0,0,China,China,0,Mandarin Chinese,,,352,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,June,18,2,0,0,0,0,0,0,Moldova,Moldova,0,Russian,,,297,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q2,2021,June,19,989,0,0,0,0,0,0,China,China,1,Chinese,,,497,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2021/
+2021Q3,2021,July,1,7,0,0,0,0,0,0,Ukraine,Ukraine,0,Ukrainian;Russian,Russia’s government,the Ukrainian military,329,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/
+2021Q3,2021,July,2,0,0,0,10,0,0,0,Russia,Russia,0,Russian,Russia,,280,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/
+2021Q3,2021,July,3,2,0,0,0,0,0,0,Iraq,Iraq,0,Arabic,Iran-backed militias,the U.S,300,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/
+2021Q3,2021,July,4,7,0,0,0,0,0,0,Jordan,Jordan,0,Arabic,the Jordanian government,its opposition,297,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/
+2021Q3,2021,July,5,15,0,0,0,0,0,0,Algeria,Algeria,0,Arabic,the Algerian government and its military,,357,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/
+2021Q3,2021,July,6,6,0,0,0,0,0,0,Mexico,Mexico,0,Spanish,,,286,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/
+2021Q3,2021,July,7,4,0,0,0,0,0,0,Mexico,Mexico,0,Spanish,a member of the National Action Party,,280,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/
+2021Q3,2021,July,8,16,1,0,0,0,0,0,Sudan,Sudan,0,Arabic,the Muslim Brotherhood,the current Sudanese government,330,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/
+2021Q3,2021,July,9,850,0,0,0,0,0,0,China,China,1,Chinese,,,412,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/
+2021Q3,2021,August,10,0,1,0,2,0,0,0,Russia,Russia,0,Arabic,Syria’s and Russia’s governments,,304,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/
+2021Q3,2021,August,11,137,0,0,0,0,0,0,Myanmar,Myanmar,0,Burmese,Myanmar’s military coup in February 2021,,239,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/
+2021Q3,2021,August,12,9,0,0,0,0,0,0,Vietnam,Vietnam,0,Vietnamese,the Vietnamese Army’s interests in the region,,244,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/
+2021Q3,2021,August,13,1196,0,0,0,0,0,0,China,China,1,Chinese,,,414,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/
+2021Q3,2021,September,14,0,0,0,3,0,0,0,Germany,Germany,0,German,"the German ""Reichsbürger"" conspiracy movement",,304,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/
+2021Q3,2021,September,15,1217,0,0,0,0,0,0,China,China,1,Chinese,,,414,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2021/
+2021Q4,2021,October,1,9,1,0,0,0,0,0,Vietnam,Vietnam,0,,,,259,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2021Q4,2021,October,2,0,0,0,22,0,0,4,India,India,0,English to domains,,,521,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2021Q4,2021,October,3,37,0,0,0,0,0,0,Sudan,Sudan,0,Arabic,the Sudanese military,,274,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2021Q4,2021,October,4,3,0,0,0,0,0,0,Uganda,Uganda,0,English,,,275,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2021Q4,2021,October,5,3311,0,0,0,0,0,0,China,China,1,Chinese,,,414,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2021Q4,2021,November,6,86,0,0,0,0,0,0,Nicaragua,Nicaragua,0,Spanish,the Nicaraguan government,opposition political parties,326,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2021Q4,2021,November,7,15368,0,0,0,0,0,0,China,China,1,Chinese,,,604,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2021Q4,2021,December,8,1,0,0,0,0,0,0,Iran,Iran,0,English,US politicians,,194,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2021Q4,2021,December,9,15,0,1,0,0,0,0,Palestine,Palestine,0,Arabic,Palestine and the Egyptian Muslim Brotherhood,,328,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2021Q4,2021,December,10,10,0,0,0,0,0,0,Belarus,Belarus,0,Arabic,,,304,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2021Q4,2021,December,11,2,1,0,0,0,0,0,,,0,French,candidates in past elections in the Central African Republic,,243,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2021Q4,2021,December,12,7,0,0,0,0,0,0,Russia,Russia,0,Russian,,,349,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2021Q4,2021,December,13,99,0,0,0,0,0,0,Russia,Russia,0,Russian,the United Russia party,its opposition,285,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2021Q4,2021,December,14,8,0,0,0,0,0,0,Russia,Russia,0,Russian,,,212,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2021Q4,2021,December,15,1,0,0,0,0,0,0,Russia,Russia,0,English pertaining to military conflicts in the Middle East. We received leads from Miburo Solutions,,,291,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2021Q4,2021,December,16,5460,0,0,0,0,0,0,China,China,1,Chinese,,,413,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2021/
+2022Q1,2022,January,1,3,0,0,0,0,0,0,,,0,Arabic,the 2019 Sudanese coup d’état,,306,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,January,2,0,0,0,0,1,0,1,Turkey,Turkey,0,Arabic,,,284,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,January,3,42,2,0,0,0,0,0,Iraq,Iraq,0,Arabic,,,302,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,January,4,4,0,1,6,0,0,2,Belarus,Belarus,0,English,,,449,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,January,5,4361,0,0,0,0,0,0,China,China,1,Chinese,,,381,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,January,6,2,0,0,0,0,0,0,Ukraine,Ukraine,0,Ukrainian,,,381,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,February,7,416,0,0,1,0,0,0,Russia,Russia,0,Russian,Russia’s recognition of Ukrainian separatist regions,the United States and NATO,412,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,February,8,1,0,0,0,0,0,0,Russia,Russia,0,Ukrainian,,,345,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,February,9,5,0,21,0,0,0,0,Russia,Russia,0,,,,416,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,February,10,12,0,0,0,0,0,0,Latin America,Latin America,0,Spanish,,,298,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,February,11,0,1,0,0,0,0,0,Philippines,Philippines,0,Tagalog;English,presidential candidate Bongbong Marcos and his family,,252,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,February,12,0,0,0,1,0,0,0,Iran,Iran,0,Arabic,,,499,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,February,13,6103,0,0,0,0,0,0,China,China,1,Chinese,,,382,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,March,14,229,0,0,0,0,0,0,Russia,Russia,0,Russian,"Russia’s actions in Ukraine, critical of condemnation of Russian President Vladimir Putin,",the United States and the West,369,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,March,15,1,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia’s actions in Ukraine,the Ukrainian military,290,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,March,16,0,0,0,0,0,0,1,Russia,Russia,0,Russian,,,438,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,March,17,3,0,0,0,0,0,1,Russia,Russia,0,,,,245,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,March,18,0,0,0,3,0,0,0,Russia,Russia,0,Russian;English;Bulgarian;Georgian;Turkish,"independence and separatist movements in Ukraine and Georgia and was critical of Ukraine, the West, and NATO",,389,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,March,19,28,0,0,0,0,0,16,Russia,Russia;Cameroon,0,French,Russia and the governing junta in Mali,France and French-led counterinsurgency operations in the region,342,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,March,20,2,0,0,5,0,0,0,Russia,Russia,0,Russian,"Russia’s actions in Ukraine and separatist movements in the disputed regions of Ukraine and that was critical of the Ukrainian government, the United States, NATO, and the EU",,569,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,March,21,0,2,0,8,0,0,0,Russia,Russia,0,Russian,Russia’s actions in Ukraine,"Ukraine, Ukrainian President Volodymyr Zelenskyy, and the United States",501,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,March,22,6,0,0,0,0,0,1,Russia,Russia,0,Russian;Ukrainian,,,422,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,March,23,12,0,0,1,0,0,1,Donbass region,Donbass region,0,Russian,separatist movements in the disputed regions of Ukraine,,361,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,March,24,10,0,0,0,0,0,0,Palestine,Palestine,0,Arabic,,,301,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q1,2022,March,25,7304,0,0,0,0,0,0,China,China,1,Chinese,,,382,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2022/
+2022Q2,2022,April,1,138,2,0,0,0,0,0,Russia,Russia,0,Russian,Russia’s actions in Ukraine and Russian President Vladimir Putin,"NATO, Ukraine, and Ukrainian President Volodymyr Zelenskyy",390,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2022/
+2022Q2,2022,April,2,44,9,0,0,0,0,0,Russia,Russia,0,Russian;French;Arabic;Chinese,Russia’s 2014 invasion of Crimea and the Wagner Group’s activity in Ukraine and Africa,,374,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2022/
+2022Q2,2022,April,3,6,0,0,0,0,0,0,Russia,Russia,0,Russian,pro-Russian activity in Ukraine,Russian opposition politician Alexei Navalny,329,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2022/
+2022Q2,2022,April,4,3,0,0,1,0,0,1,Slovakia,Slovakia;Germany,0,Slovak,Russian President Vladimir Putin and Russia’s claimed justifications for its invasion of Ukraine,,475,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2022/
+2022Q2,2022,April,5,0,1,0,2,0,0,0,Costa Rica,Costa Rica,0,Spanish,,,439,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2022/
+2022Q2,2022,April,6,1546,0,0,0,0,0,0,China,China,1,Chinese,,,383,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2022/
+2022Q2,2022,May,7,20,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia’s actions in Ukraine and Russian President Vladimir Putin,"NATO, Ukraine, and Ukrainian President Volodymyr Zelenskyy",370,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2022/
+2022Q2,2022,May,8,5,0,1,0,0,0,1,Russia,Russia,0,Russian;Bulgarian,separatist movements in the disputed regions of Ukraine,Ukraine and the West,382,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2022/
+2022Q2,2022,May,9,14,0,0,0,0,0,0,Russia,Russia,0,Russian,,,259,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2022/
+2022Q2,2022,May,10,0,0,0,1,0,0,0,Iran,Iran,0,English,,,382,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2022/
+2022Q2,2022,May,11,3,0,0,0,0,0,0,China,China,0,English,,,191,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2022/
+2022Q2,2022,May,12,4067,0,0,0,0,0,0,China,China,1,Chinese,,,382,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2022/
+2022Q2,2022,June,13,4,0,0,0,0,0,1,Russia,Russia;Azerbaijan,0,Russian,,,289,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2022/
+2022Q2,2022,June,14,1556,0,0,0,0,0,0,China,China,1,Chinese,,,383,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2022/
+2022Q3,2022,July,1,7,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the U.S,272,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,July,2,7,0,0,0,0,0,3,China,China,0,English;Chinese,the Chinese semiconductor and tech industries,the U.S,358,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,July,3,2150,0,0,0,0,0,0,China,China,1,Chinese,,,383,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,August,4,10,0,0,120,0,0,0,China,China,0,English;Chinese;Russian;Ukrainian;Thai;Hindi;French;Arabic;Italian;Vietnamese;Korean,,,657,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,August,5,12,4,2,3,0,0,0,United States,United States,0,English;Arabic;Farsi;Russian,,,437,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,August,6,15,0,0,0,0,0,0,Sudan,Sudan,0,Arabic,the Sudanese Rapid Support Forces and their leader Hemetti,,315,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,August,7,3,0,0,0,0,0,0,Russia,Russia,0,English;German,Russia,the United States,355,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,August,8,0,0,0,1,0,0,1,Turkey,Turkey,0,Turkish,Turkey’s AK Party,,359,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,August,9,12,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia and the Russian military,"NATO, Ukraine, and the West",378,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,August,10,15,0,1,0,0,0,2,Vietnam,Vietnam,0,Chinese;Japanese;Korean;German,Russia,Ukraine and China,351,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,August,11,1,1,0,1,0,0,0,Russia,Russia,0,Russian,,,330,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,August,12,1104,0,0,0,0,0,0,China,China,1,Chinese,,,382,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,September,13,0,0,0,4,0,0,1,North Macedonia,North Macedonia,0,English,,,399,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,September,14,5,0,0,0,0,0,0,Myanmar,Myanmar,0,Burmese,,,222,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,September,15,3,0,0,0,0,0,0,Russia,Russia,0,French,Russian policy objectives in Libya,,344,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,September,16,0,0,0,1,0,0,0,Iran,Iran,0,Arabic,,,266,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q3,2022,September,17,6957,0,144,0,0,0,0,China,China,1,Chinese,,,414,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2022/
+2022Q4,2022,October,1,76,0,0,0,0,0,0,Brazil,Brazil,0,Brazilian Portuguese,Brazilian President Jair Bolsonaro,,234,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,October,2,718,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia and Russian President Vladimir Putin,Ukraine and the West,321,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,October,3,8,0,0,2,0,0,0,Russia,Russia,0,English,,,395,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,October,4,27,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Western Europe and Ukraine,236,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,October,5,30,0,0,0,0,0,5,Russia,Russia,0,Russian,Russia and Russian President Vladimir Putin,"Ukraine, NATO, and the West",341,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,October,6,5197,0,17,0,0,0,0,China,China,1,Chinese,,,414,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,November,7,0,0,0,1,0,0,0,Iran,Iran,0,Arabic,the Syrian government and Iran,,264,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,November,8,0,0,0,3,0,0,1,Iran,Iran,0,English,"independence movements in Scotland, Wales, and Northern Ireland",the United Kingdom and its recent governments,502,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,November,9,0,0,0,15,0,0,1,Iran,Iran,0,Arabic;Farsi;English;French;Malay,"Iran, Syria, and Palestine","the United States, Saudi Arabia, and Israel",390,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,November,10,515,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia,230,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,November,11,19,0,6,0,0,0,2,Colombia,Colombia,0,Spanish,,,388,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,November,12,13,5,0,0,0,0,1,Argentina,Argentina,0,Spanish,,,390,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,November,13,57,0,0,0,0,0,0,Brazil,Brazil,0,Portuguese,Brazilian President Jair Bolsonaro,,224,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,November,14,3,0,0,0,0,0,0,China,China,0,Chinese,,,255,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,November,15,0,0,0,1,0,0,1,China,China,0,English,,,317,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,November,16,7599,0,3,0,0,0,1,China,China,1,Chinese,,,433,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,December,17,121,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,275,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,December,18,5,1,0,0,0,0,0,Russia,Russia,0,Russian,Russia,,335,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,December,19,0,0,0,1,0,0,0,Iran,Iran,0,English,Iran,"the United States, the West, and Israel",282,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,December,20,20,15,0,13,0,0,3,Vietnam,Vietnam,0,English;Vietnamese,,,408,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,December,21,5233,0,0,0,0,0,0,China,China,1,Chinese,,,383,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2022Q4,2022,December,22,22,0,1,0,0,0,0,Myanmar,Myanmar,0,Burmese,,,272,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2022/
+2023Q1,2023,January,1,0,0,0,2,0,0,0,Poland,Poland,0,Polish,Russia,the United States and Ukraine,415,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,January,2,87,0,0,0,0,0,0,Russia,Russia,0,Russian,the Wagner Group and Russia’s performance in the war in Ukraine,,303,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,January,3,7,0,0,0,0,0,0,Russia,Russia,0,Russian,"the Russian government, the war in Ukraine, and the quality of daily life in Russia for the average Russian citizen",,355,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,January,4,4,0,0,0,0,0,0,,,0,German,,,184,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,January,5,40,0,0,0,0,0,0,Iran,Iran,0,Farsi;English;Hindi;Urdu,the Iranian government,protesters in Iran,338,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,January,6,1088,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,274,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,January,7,6285,0,52,0,0,0,0,China,China,1,Chinese,,,413,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,February,8,207,0,10,0,0,0,0,Russia,Russia,0,Russian;English,Russia and Russia’s invasion of Ukraine,,313,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,February,9,193,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia and Russian President Vladimir Putin,"Ukraine, NATO, and the West",319,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,February,10,15,0,10,7,0,0,0,Albania,Albania,0,Farsi;Pashto;English,the People's Mujahedin Organization of Iran (MEK),the Iranian government,565,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,February,11,4787,0,14,0,0,0,0,China,China,1,Chinese,,,486,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,March,12,6,0,0,0,0,0,0,Russia,Russia,0,,,,241,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,March,13,320,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia and Russian President Vladimir Putin,"Ukraine, NATO and the West",318,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,March,14,112,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine,271,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,March,15,14,0,0,0,0,0,0,Israel,Israel,0,English,,,225,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,March,16,10,4,0,0,0,0,0,Venezuela,Venezuela,0,Spanish,Venezuelan President Nicolás Maduro Moros,,250,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,March,17,21,0,2,0,0,0,2,Nigeria,Nigeria,0,English,the Indigenous People of Biafra (IPOB) movement,voting and democratic processes in Nigeria,334,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q1,2023,March,18,6930,0,0,0,0,0,0,China,China,1,Chinese,,,382,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2023/
+2023Q2,2023,April,1,13,2,0,0,0,0,0,Lithuania,Lithuania,0,Lithuanian,Russia,"Ukraine, NATO and the EU",259,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,April,2,1,0,0,0,0,0,0,Russia,Russia,0,,,,133,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,April,3,5,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia and Russian President Vladimir Putin,Ukraine,306,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,April,4,139,0,0,0,0,0,0,Ukraine,Ukraine,0,Russian,Russia and Kazakhstan President Kassym-Jomart Tokayev,,242,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,April,5,18,1,0,0,0,0,4,Turkey,Turkey,0,,,,290,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,April,6,6,0,0,0,0,0,0,Iran,Iran,0,Arabic,the Iran government,,202,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,April,7,113,0,0,0,0,0,0,Azerbaijan,Azerbaijan,1,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,280,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,April,8,141,0,0,0,0,0,0,Uzbekistan,Uzbekistan,1,Uzbeki language,Uzbekistan President Shavkat Mirziyoyev,,247,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,April,9,3495,0,28,0,0,0,0,China,China,1,Chinese,,,488,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,May,10,14,0,0,0,0,0,0,Turkey,Turkey,0,Turkish,the AK Party,,199,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,May,11,68,0,0,0,0,0,0,Turkey,Turkey,0,Turkish,the Nationalist Movement Party (MHP) and Victory Party,,241,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,May,12,14,0,0,0,0,0,0,Iran,Iran,0,,Palestine,Israel,243,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,May,13,3,0,0,0,0,0,0,Iran,Iran,0,French;English,,,279,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,May,14,337,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia and Russian President Vladimir Putin,"Ukraine, NATO and the West",318,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,May,15,7,0,0,0,0,0,0,Russia,Russia,0,Russian,,,212,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,May,16,35,0,0,0,0,0,0,Spain,Spain,0,Spanish,,,206,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,May,17,188,0,0,0,0,0,0,Mexico,Mexico,0,Spanish,the Morena party and Senator Ricardo Monreal,,232,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,May,18,9599,0,3,0,0,0,0,China,China,1,Chinese,,,402,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,June,19,239,0,0,0,0,0,0,Mexico,Mexico,0,Spanish,the Morena party and Senator Ricardo Monreal,,232,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,June,20,14,0,0,0,0,0,0,Slovakia,Slovakia,0,,Russia,the West,232,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,June,21,26,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,230,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,June,22,91,0,0,0,0,0,0,Russia,Russia,0,Russian related to the Russia-Ukraine war,Russia,Ukraine,251,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,June,23,380,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,276,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,June,24,6,0,0,0,0,0,0,Turkey,Turkey,0,Turkish,the AK Party,,198,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,June,25,163,0,0,0,0,0,0,Azerbaijan,Azerbaijan,1,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,280,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,June,26,10,0,0,0,0,0,0,China,China,0,Tibetan;English,,,304,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q2,2023,June,27,6575,0,0,0,0,0,0,China,China,1,Chinese,,,382,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2023/
+2023Q3,2023,July,1,0,0,0,12,0,0,3,Slovakia,Slovakia,0,,Russia,the West,315,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,July,2,22,0,0,0,0,0,0,Uzbekistan,Uzbekistan,0,Uzbeki language,Uzbekistan President Shavkat Mirziyoyev,,238,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,July,3,2,0,0,19,0,0,2,Togo,Togo;Burkina Faso,0,,,,304,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,July,4,7467,0,183,0,0,0,0,China,China,1,Chinese,,,435,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,August,5,327,0,0,0,0,0,0,Mexico,Mexico,0,Spanish,the Morena party and Senator Ricardo Monreal,,232,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,August,6,9,0,0,0,0,0,0,Iran,Iran,0,,,,189,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,August,7,3,0,0,0,0,0,0,Russia,Russia,1,Russian,Russia,"Ukraine, NATO and the United States",305,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,August,8,2,0,0,33,0,0,0,Russia,Russia,0,German;English;French;Arabic,Russia,Ukraine and the West,379,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,August,9,0,0,0,12,0,0,0,Russia,Russia,0,,,,170,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,August,10,200,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,275,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,August,11,92,0,0,0,0,0,0,Azerbaijan,Azerbaijan,1,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,279,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,August,12,0,0,0,8,0,0,0,India,India,0,,,,274,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,August,13,37,0,0,0,0,0,0,Vietnam,Vietnam,0,Vietnamese,the Vietnamese government and its policies,,233,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,August,14,5534,0,0,0,0,0,0,China,China,1,Chinese,,,403,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,September,15,53,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the government of Azerbaijan,273,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,September,16,0,0,0,2,0,0,0,Iran,Iran,0,Turkish on current events in the Middle East,Iran and Palestine,"the West, Israel, and the US",391,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,September,17,40,0,0,0,0,0,0,Poland,Poland,0,Polish about the upcoming Polish election,,,252,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,September,18,12,0,0,0,0,0,0,Russia,Russia,0,Russian about the Russia-Ukraine war,Russia,Ukraine and the West,259,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,September,19,1,0,0,1,0,0,0,China,China,0,English,China,the US,382,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,September,20,14,0,3,0,0,0,0,China,China,0,,,,394,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q3,2023,September,21,5783,0,31,0,0,0,0,China,China,1,Chinese,,,455,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2023/
+2023Q4,2023,October,1,8,0,0,0,0,0,0,Iran,Iran,0,,,,197,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,October,2,14,0,0,0,0,0,0,Iran,Iran,0,Hindi;Arabic,the government of Iran,,216,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,October,3,355,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,275,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,October,4,13,0,1,0,0,0,0,Russia,Russia,0,English,,,224,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,October,5,6,1,0,4,0,0,0,Russia,Russia,0,English;Italian;Spanish;Polish,Russia,,362,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,October,6,57,0,0,0,0,0,0,Russia,Russia,0,Russian;Azerbaijani;Turkish,"Azerbaijani interests in the Nagorno-Karabakh region,",Russia and Armenia,300,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,October,7,41,0,0,0,0,0,0,Ukraine,Ukraine,0,Russian,Russia,the West,275,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,October,8,90,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,271,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,October,9,21,0,0,0,0,0,8,Ethiopia,Ethiopia,0,,,,237,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,October,10,40,0,0,1,0,0,0,Sudan,Sudan,0,Arabic,,,279,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,October,11,317,0,0,0,0,0,0,Turkey,Turkey,0,Turkish,a Turkish political party,,213,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,October,12,3785,0,0,0,0,0,0,China,China,1,Chinese,,,434,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,November,13,39,0,1,2,0,0,0,Iran,Iran,0,Arabic,the Islamic Republic of Iran,,332,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,November,14,40,0,0,0,0,0,0,Iran,Iran,0,Azerbaijani;Farsi,Iran’s government,Israel and the US,250,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,November,15,2,0,0,0,0,0,1,Pakistan,Pakistan,0,Urdu,the Pakistan People's Party,,276,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,November,16,68,5,1,8,0,0,0,Pakistan,Pakistan,0,Urdu;English,the Pakistan Army,India,367,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,November,17,0,0,0,21,0,0,0,Togo,Togo,0,,,,399,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,November,18,110,0,0,0,0,0,0,Ukraine,Ukraine,0,Russian,Russia's and Kazakhstan’s governments,,241,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,November,19,7,0,0,0,0,0,0,Russia,Russia,0,Spanish,Russia,Ukraine and the West,229,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,November,20,282,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,275,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,November,21,0,0,0,32,0,0,0,Russia,Russia,0,English;German;French,,,424,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,November,22,33,0,0,0,0,0,0,Russia,Russia,0,Russian,the Russian government,"Ukraine, the US, and Western Europe",261,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,November,23,26,0,0,0,0,0,0,Russia,Russia,0,Russian,the Russian government,"Ukraine, the US, and the West",255,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,November,24,0,0,0,0,0,0,0,Taiwan,Taiwan,0,Chinese,an opposition party,Taiwan's ruling party,236,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,November,25,2702,0,0,0,0,0,0,China,China,1,Chinese;English,,,329,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,December,26,23,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,274,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,December,27,0,0,0,2,1,0,0,Turkey,Turkey;Russia,0,Turkish,Russia,Ukraine,307,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,December,28,3,0,0,0,0,0,0,Thailand,Thailand,0,Thai,,,210,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2023Q4,2023,December,29,1953,0,52,0,0,0,0,China,China,1,Chinese;English,,,350,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2023/
+2024Q1,2024,January,1,0,0,0,4,0,0,0,Italy,Italy,0,English;Czech;Farsi,the Russian government and Russia’s ongoing war in Ukraine,,312,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,January,2,0,1,0,2,0,0,0,Israel,Israel,0,Arabic;Hebrew;English;Spanish;French;German;Farsi,,,407,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,January,3,0,2,2,42,1,0,0,Turkey,Turkey,0,Arabic,,,382,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,January,4,0,1,0,3,0,0,0,Kuwait,Kuwait,0,Arabic,the government of Kuwait as well as content about news and politics in the Arab world,,351,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,January,5,134,0,0,0,0,0,0,Indonesia,Indonesia,0,,the Indonesian ruling party,,220,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,January,6,5306,0,0,0,0,0,0,China,China,1,Chinese;English,,,330,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,February,7,4,0,0,0,0,0,0,Iran,Iran,0,English;Hebrew,,,360,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,February,8,33,0,0,1,0,0,0,Iran,Iran,0,English;Spanish;Farsi,"Iran, Yemen, and Palestine",the US and Israel,349,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,February,9,3,0,8,0,0,0,1,Pakistan,Pakistan,0,Urdu;English,the Pakistan Muslim League Nawaz party,,308,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,February,10,0,0,0,5,0,0,0,Russia,Russia,0,English;German;French,,,387,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,February,11,73,0,0,0,0,0,0,Russia,Russia,0,Russian,Russian leadership,"Ukraine, the US and Western Europe",256,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,February,12,4,0,0,0,0,0,0,Russia,Russia,0,German;Arabic,the Russian government,,218,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,February,13,11,0,0,0,0,0,0,Indonesia,Indonesia,0,Bahasa Indonesia,the Indonesian ruling party,,226,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,February,14,31,2,0,0,0,0,1,China,China,0,English,,,299,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,February,15,15,0,0,0,0,0,0,China,China,0,Chinese,,,335,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,February,16,1341,0,48,0,0,0,0,China,China,1,Chinese;English,,,349,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,March,17,40,0,0,0,0,0,2,Afghanistan,Afghanistan,0,Farsi;English,Palestine,Israel and the US,268,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,March,18,7,0,0,0,0,0,0,Argentina,Argentina,0,Portuguese,,,245,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,March,19,22,0,3,0,0,0,1,Iran,Iran,0,English;Farsi,Iran and Yemen,Israel,272,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,March,20,48,0,0,0,0,0,0,Indonesia,Indonesia,0,Bahasa Indonesia,the Indonesian ruling party,,228,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,March,21,0,0,1,0,0,0,0,Taiwan,Taiwan,0,Chinese,Taiwan’s unification with the People’s Republic of China (PRC),the Democratic Progressive Party (DPP),299,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,March,22,33,0,0,0,0,0,3,Cameroon,Cameroon;Haiti,0,French,China,the West,266,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,March,23,0,0,0,107,0,0,0,China,China,0,Korean;Japanese;Russian;English;Portuguese;Italian;Spanish;other languages,China,,386,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,March,24,3066,0,540,0,0,0,0,China,China,1,Chinese;English,,,350,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,March,25,16,0,0,4,0,0,0,India,India,0,English,the Indian government,the government of Pakistan,336,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,March,26,140,1,0,0,0,0,0,India,India,0,Marathi,the government in the state of Maharashtra,,247,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q1,2024,March,27,147,0,0,0,0,0,0,India,India,0,,,,162,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2024/
+2024Q2,2024,April,1,0,1,0,0,0,0,1,Indonesia,Indonesia,0,Bahasa Indonesia,the ruling party,,231,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,April,2,0,0,37,0,0,0,0,Indonesia,Indonesia,0,Bahasa Indonesia,the ruling party,,212,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,April,3,2,0,0,0,0,0,0,Myanmar,Myanmar,0,Burmese;English,the Burmese military government,pro-independence groups,270,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,April,4,0,0,0,10,0,0,1,Philippines,Philippines;India,0,English;Norwegian,,,394,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,April,5,59,0,0,0,0,0,0,Pakistan,Pakistan,0,Urdu,,,217,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,April,6,11,0,0,0,0,0,0,Russia,Russia,0,,Russia,Ukraine,212,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,April,7,378,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,275,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,April,8,11,0,0,0,0,0,0,France,France,0,French,,,223,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,April,9,1320,0,1177,0,0,0,0,China,China,1,Chinese;English,,,354,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,April,10,123,2,0,0,0,0,0,India,India,0,,,,192,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,April,11,88,0,0,0,0,0,0,India,India,0,Hindi,an Indian politician in Maharashtra,,274,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,April,12,13,0,0,0,0,0,0,India,India,0,Hindi;English,politicians in Rajasthan state,,226,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,April,13,304,0,0,0,0,0,0,India,India,0,Odia;Hindi;English,politicians in Odisha state,,230,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,April,14,124,0,0,0,0,0,0,India,India,0,Telugu;Hindi;English,politicians in Andhra Pradesh state,,240,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,April,15,82,0,0,0,0,0,0,India,India,0,Hindi,an activist and their organization in Bihar state,,233,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,May,16,20,0,0,0,0,0,0,Mexico,Mexico,0,Spanish,,,209,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,May,17,28,0,0,0,0,0,0,Mexico,Mexico,0,Spanish,the Mexican ruling party,,211,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,May,18,0,1,0,0,0,0,0,Argentina,Argentina,0,Portuguese,,,240,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,May,19,2357,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,277,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,May,20,21,0,0,0,0,0,0,Russia,Russia,0,Russian;French;Italian;Polish;Ukrainian;German,Russia,the West,336,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,May,21,12,0,0,0,0,0,0,Bangladesh,Bangladesh,0,Bengali;English,,,308,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,May,22,4,0,0,0,0,0,0,Iran,Iran,0,English;Farsi;Arabic,"Iran, Yemen, Palestine and Islam",Israel,257,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,May,23,2,0,0,2,0,0,0,Israel,Israel,0,English,,,422,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,May,24,1595,0,32,0,0,0,0,China,China,1,Chinese;English,,,351,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,June,25,1253,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,277,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,June,26,9,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,270,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,June,27,0,0,0,112,0,0,0,China,China,0,English;French;Japanese;Thai;Chinese;other languages,China among news and current events content for different regional audiences,,400,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q2,2024,June,28,3931,0,0,0,0,0,0,China,China,1,Chinese;English,,,330,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2024/
+2024Q3,2024,July,1,89,0,0,0,0,0,0,Ecuador,Ecuador,0,Spanish,,,202,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,July,2,0,0,0,10,0,0,0,United States,United States,0,English,,,424,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,July,3,27,0,0,0,0,0,0,Russia,Russia,0,English;Polish;French;Russian,Russia,Ukraine and Western institutions,341,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,July,4,0,0,0,25,0,0,0,Russia,Russia,0,English;German;French,,,388,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,July,5,26,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,230,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,July,6,0,0,1,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine,265,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,July,7,34,1,0,0,0,0,0,Russia,Russia,0,Russian;Spanish;German;English,Russia,the West,265,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,July,8,18,0,0,0,0,0,0,Russia,Russia,0,English,Russia,the U.S,217,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,July,9,5,0,0,0,0,0,0,Russia,Russia,0,French;Arabic;Spanish,Russia,the West,236,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,July,10,12,1,0,0,0,0,0,Russia,Russia,0,Polish;German;Italian;English;Hungarian;Czech;Dari,Russia,the West,288,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,July,11,7319,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,277,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,July,12,0,0,0,13,0,0,0,Russia,Russia,0,English,Russia,Ukraine and the West,282,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,July,13,0,0,0,7,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,281,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,July,14,583,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,272,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,July,15,5554,0,15,4,0,0,0,China,China,1,Chinese;English,,,437,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,August,16,0,0,0,2,0,0,0,,,0,French,,,226,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,August,17,99,0,0,0,0,0,0,Russia,Russia,0,French;Arabic;Polish;English;German;Italian;Turkish;Hebrew;Russian,Russia,Ukraine and the West,300,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,August,18,806,0,0,0,0,0,0,Russia,Russia,0,English,,,195,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,August,19,0,0,0,25,0,0,0,Russia,Russia,0,German,Russia,the West,330,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,August,20,4253,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,277,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,August,21,49,0,0,0,0,0,0,Russia,Russia,0,Russian,,,284,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,August,22,1232,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,274,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,August,23,0,0,0,498,0,0,0,China,China,0,,,,401,1,1,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,August,24,7767,0,1004,0,0,0,0,China,China,1,Chinese;English,,,354,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,25,103,0,0,0,0,0,0,France,France,0,French,,,215,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,26,0,0,0,0,0,0,0,United Kingdom,United Kingdom,0,,,,267,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,27,0,0,1,8,0,0,0,Cameroon,Cameroon,0,French,Russia,France and the West,354,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,28,4164,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,277,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,29,0,0,0,16,0,0,0,Russia,Russia,0,Arabic;French;German;English;Italian,,,413,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,30,60,0,0,0,0,0,0,Russia,Russia,0,English;Polish;French;German;Italian;Turkish;Hebrew;Russian,Russia,Ukraine,279,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,31,21,7,0,1,0,0,0,Russia,Russia,0,English;French;Russian,Russia,France and the US,406,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,32,0,0,0,3,0,0,0,Russia,Russia,0,English,Russia,Ukraine,300,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,33,0,0,0,1,0,0,0,Russia,Russia,0,English,Russia,Ukraine and the West,280,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,34,0,0,7,116,0,0,0,Russia,Russia,0,English,Russia,Ukraine,351,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,35,26,5,0,0,0,0,0,Russia,Russia,0,English,,,317,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,36,0,0,0,3,0,0,0,Russia,Russia,0,Georgian;Armenian,Russia as well as content related to events and politics in Georgia and Armenia,,386,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,37,1877,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,274,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,38,2,0,0,0,0,0,0,Iran,Iran,0,English;Farsi,the Iranian government and Palestine,Israel,253,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,39,11,1,0,0,0,0,1,Iran,Iran,0,Arabic;English,,,261,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,40,4,1,0,0,0,0,0,Iran,Iran,0,Urdu;English;Farsi;Arabic;Bengali,the Iranian government and Palestine,Israel,295,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,41,0,0,0,22,0,0,0,Iran,Iran,0,English;French;Arabic,Palestine,Israel,417,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,42,2,0,0,0,0,0,0,China,China,0,English,China,the West,246,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q3,2024,September,43,6019,0,1432,0,0,0,0,China,China,1,Chinese;English,,,354,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2024/
+2024Q4,2024,October,1,11,0,0,0,0,0,0,Moldova,Moldova,0,Russian;Romanian,a candidate in Moldova's presidential election,,247,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,2,0,0,0,27,0,0,0,Iran,Iran,0,Arabic;English;French;Spanish,,,423,0,1,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,3,0,0,4,1,0,0,1,Iran,Iran,0,English;Farsi,Iran and Yemen,Israel,354,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,4,15,0,0,0,0,0,0,Iran,Iran,0,Arabic;Urdu,Palestine and Iran and was critical of Israel and the US,,249,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,5,0,0,0,7,0,0,0,Russia,Russia,0,English;French;German;Turkish,Russia and was critical of Ukraine,,482,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,6,0,0,0,1,0,0,0,,,0,English,,,218,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,7,33,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia and President Vladimir Putin and was critical of Ukraine,,250,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,8,10,0,0,0,0,0,0,Russia,Russia,0,,,,190,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,9,101,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia and was critical of Moldova,,273,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,10,28,0,0,0,0,0,2,Ghana,Ghana,0,French,the People’s Republic of China (PRC) and Russia,,255,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,11,191,0,0,0,0,0,0,Russia,Russia,0,English;French;German;Italian;Polish;Turkish;Russian,Russia and was critical of Ukraine,,276,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,12,547,1,0,0,0,0,0,Russia,Russia,0,English,,,213,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,13,4065,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia and was critical of Ukraine and the West,,281,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,14,2282,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan and was critical of Armenia and critics of the Azerbaijani government,,278,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,15,4,0,0,1,0,0,0,,,0,,,,294,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,16,0,0,0,206,0,0,0,,,0,,"the People’s Republic of China (PRC), including content about the 2024 Taiwan election and content critical of US foreign policy",,410,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,October,17,6318,0,0,0,0,0,0,China,China,1,Chinese;English,,,328,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,November,18,0,1,0,2,0,0,0,Ukraine,Ukraine,0,English,,,294,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,November,19,21,0,0,0,0,0,0,Germany,Germany,0,German,a specific German political party,,243,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,November,20,0,0,0,1,0,0,0,Russia,Russia,0,Russian;English;German,Russia,Ukraine and the West,414,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,November,21,4,0,0,0,0,0,0,Russia,Russia,0,Romanian;Russian,Russia,Moldova,229,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,November,22,25,0,0,0,0,0,0,Russia,Russia,0,English;German;Russian,Russia,Ukraine and the West,249,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,November,23,6,0,0,0,0,0,0,Russia,Russia,0,English;German,Russia,Ukraine and the West,240,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,November,24,2,2,0,1,0,0,0,Russia,Russia,0,English,Russia,the US and Israel,330,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,November,25,51,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine,268,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,November,26,1903,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,277,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,November,27,3868,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,274,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,November,28,2,0,0,0,0,0,0,Iran,Iran,0,English;Farsi,Iran and Yemen,Israel,231,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,November,29,5028,0,2,0,0,0,0,China,China,1,Chinese;English,,,348,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,December,30,0,1,0,0,0,0,0,,,0,,Russia,,175,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,December,31,0,0,0,1,0,0,0,Russia,Russia,0,English;French;Turkish,,,349,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,December,32,0,0,0,1,0,0,0,Russia,Russia,0,Russian,Russia,the Moldovan government,283,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,December,33,3,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,the EU and the Moldovan government,244,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,December,34,12,0,0,3,0,0,0,Russia,Russia,0,Arabic;English;French;German,Russia,Ukraine,330,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,December,35,5,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine,267,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,December,36,2471,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,277,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,December,37,4167,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,274,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2024Q4,2024,December,38,10291,0,0,0,0,0,0,China,China,1,Chinese;English,,,329,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2024/
+2025Q1,2025,January,1,12,0,0,1,0,0,0,Russia,Russia,0,German;English,Russia,,289,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,January,2,81,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine,217,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,January,3,0,0,0,57,0,0,0,Russia,Russia,0,English;French;German;Russian;other languages,Russia,Ukraine,376,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,January,4,0,0,0,8,0,0,0,Russia,Russia,0,multiple European languages;Japanese,,,290,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,January,5,4,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine,267,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,January,6,1263,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,277,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,January,7,0,0,0,21,0,0,0,United States,United States,0,English,,,338,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,January,8,0,1,0,0,0,0,0,Romania,Romania,0,Romanian,,,216,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,January,9,31,0,0,0,0,0,0,Nigeria,Nigeria,0,English,Russia,Ukraine and the West,231,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,January,10,0,0,0,1,0,0,0,Israel,Israel,0,Arabic,,,295,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,January,11,20,1,0,6,0,0,0,Iran,Iran,0,Arabic;Farsi;Hindi;Urdu,Palestine and the Iranian government,Israel and the US,382,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,January,12,1562,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,274,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,January,13,0,0,0,25,0,0,0,China,China,0,Chinese;English;French;German;Italian,the Chinese government,,423,1,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,January,14,11697,0,0,0,0,0,0,China,China,1,Chinese;English,,,300,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,February,15,0,0,0,72,0,0,0,,,0,German,Russia,Ukraine,306,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,February,16,13,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,230,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,February,17,0,0,0,47,0,0,0,Russia,Russia,0,Arabic;English;French;German;Hebrew;Italian;Polish;Ukrainian,Russia,Ukraine and the West,406,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,February,18,1,0,0,0,0,0,0,Russia,Russia,0,German,Russia,,190,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,February,19,13,0,0,0,0,0,0,Russia,Russia,0,German,Russia,,192,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,February,20,0,0,0,177,0,0,0,Russia,Russia,0,English;French;German;Russian;Ukrainian;other languages,Russia,Ukraine and the West,401,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,February,21,32,0,0,0,0,0,0,Russia,Russia,0,English;French;German;Polish;Turkish;Ukrainian,Russia,Ukraine,264,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,February,22,2,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine,267,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,February,23,1482,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,277,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,February,24,3,1,0,1,0,0,1,Germany,Germany,0,,,,342,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,February,25,0,0,0,1,0,0,0,Germany,Germany,0,German,,,268,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,February,26,9,0,0,6,0,0,0,Iran,Iran,0,Arabic;Farsi,Iran’s government and Palestine,Israel,333,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,February,27,787,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,272,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,February,28,1707,0,1736,2,0,0,0,China,China,1,Chinese;English,,,409,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,March,29,2,0,0,0,0,0,0,Russia,Russia,0,Polish,Russia,"Ukraine, the EU and the Polish government",249,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,March,30,12,3,1,4,0,0,0,Russia,Russia,0,Farsi;Italian;Kyrgyz;Russian;Spanish,Russia,Ukraine and the West,387,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,March,31,12,0,0,0,0,0,0,Russia,Russia,0,French;German;Polish;Russian,Russia,Ukraine,244,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,March,32,0,0,0,1,0,0,0,Russia,Russia,0,English;French;German;Russian,,,283,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,March,33,0,0,0,1,0,0,0,Russia,Russia,0,Russian,,,328,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,March,34,63,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine,268,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,March,35,1377,0,0,1,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,362,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,March,36,64,0,0,0,0,0,0,Romania,Romania,0,Romanian,,,222,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,March,37,4,0,0,0,0,0,0,Romania,Romania,0,Romanian,,,220,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,March,38,0,0,1,2,0,0,0,Israel,Israel,0,English,Israel,,274,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,March,39,542,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,272,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,March,40,0,0,1,1,0,0,0,China,China,0,English;Chinese,,,363,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q1,2025,March,41,2472,0,1,0,0,0,0,China,China,1,Chinese;English,,,318,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q1-2025/
+2025Q2,2025,April,1,43,0,0,0,0,0,0,Turkey,Turkey,0,Turkish,the Turkish Victory Party,,212,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,April,2,6,0,0,0,0,0,0,Russia,Russia,0,Russian;Ukrainian,Russia,Ukraine,230,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,April,3,37,0,0,0,0,0,0,Russia,Russia,0,English;Russian,Russia,Ukraine,229,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,April,4,22,0,0,0,0,0,0,Russia,Russia,0,English;Polish;Russian;Ukrainian,Russia,"Ukraine, Poland, and the West",271,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,April,5,0,0,0,1,0,0,0,Russia,Russia,0,Russian,,,255,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,April,6,12,0,0,0,0,0,0,Russia,Russia,0,Farsi;Russian;Bahasa Indonesian,"Russia, Iran, and China",NATO and the West,274,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,April,7,3,0,1,0,0,0,0,Russia,Russia,0,English;French,Russia,Ukraine and the West,259,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,April,8,1045,0,0,2,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,363,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,April,9,4,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine,267,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,April,10,12,1,0,9,0,0,1,Romania,Romania,0,Romanian,a specific Romanian political party,,345,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,April,11,0,0,0,2,0,0,0,Iran,Iran,0,Arabic,,,272,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,April,12,12,0,0,0,0,0,0,Iran,Iran,0,Arabic,the Iranian government and Palestine,Israel,243,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,April,13,0,1,0,1,0,0,0,Ghana,Ghana,0,English,,,405,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,April,14,356,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,272,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,April,15,4,0,0,0,0,0,0,China,China,0,English;Chinese,China,the Philippines,265,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,April,16,1545,0,0,0,0,0,0,China,China,1,Chinese;English,,,299,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,May,17,20,4,1,0,0,0,0,Russia,Russia,0,Spanish;English;Serbian;Russian,Russia,Ukraine and the West,360,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,May,18,6,1,0,0,0,0,0,China,China,0,English,the PRC and President Xi Jinping,,266,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,May,19,1,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine,266,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,May,20,507,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,275,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,May,21,457,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,272,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,May,22,3592,0,0,0,0,0,0,China,China,1,Chinese;English,,,299,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,June,23,2,0,0,0,0,0,0,Russia,Russia,0,Spanish;English,Russia,Ukraine and the EU,239,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,June,24,2,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine,267,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,June,25,392,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,275,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,June,26,4,0,0,0,0,0,0,Israel,Israel,0,English;French;German;Italian;Greek,Israel,Palestine,254,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,June,27,228,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,272,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q2,2025,June,28,2598,0,0,1,0,0,0,China,China,1,Chinese;English,,,384,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q2-2025/
+2025Q3,2025,July,1,5,0,0,0,0,0,0,Russia,Russia,0,Ukrainian,Russia,the Ukrainian government,235,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,July,2,382,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,275,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,July,3,132,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine,218,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,July,4,13,0,0,0,0,0,0,Russia,Russia,0,Romanian;Polish;French;German;Russian,Russia,Ukraine and the West,268,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,July,5,12,1,0,4,0,0,0,Russia,Russia,0,Armenian;Bahasa Indonesia;Farsi;Russian,"Russia, Iran and China",NATO and the West,391,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,July,6,39,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,230,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,July,7,114,0,0,0,0,0,0,Russia,Russia,0,Romanian,Russia,the West,220,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,July,8,0,0,0,10,0,0,0,Russia,Russia,0,Arabic;German;Turkish,Russian,the West,290,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,July,9,501,0,0,0,0,0,0,Turkey,Turkey,0,Turkish,the Turkish government,,210,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,July,10,28,1,0,0,0,0,0,Turkey,Turkey,0,Turkish,the Turkish government,,227,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,July,11,85,0,0,0,0,0,0,Turkey,Turkey,0,Turkish,Iran,Israel,214,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,July,12,12,0,0,0,0,0,0,Poland,Poland,0,Polish,Russia,the Moldova and Ukraine governments,244,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,July,13,183,0,0,0,0,0,0,Philippines,Philippines,0,Tagalog,the government of the Philippines,,230,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,July,14,88,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,271,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,July,15,2497,0,1,3,0,0,0,China,China,1,Chinese;English,,,431,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,16,0,4,0,5,0,0,0,Russia,Russia,0,,Russia,,254,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,17,247,0,0,0,0,0,0,Russia,Russia,0,Russian;Romanian,,,222,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,18,185,0,0,0,0,0,0,Russia,Russia,0,Russian;Romanian,,,222,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,19,14,2,0,1,0,0,0,Russia,Russia,0,Russian;Kyrgyz;French,Russia,Ukraine and the West,349,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,20,11,0,0,0,0,0,0,Russia,Russia,0,Russian;Ukrainian;Spanish;Romanian,,,256,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,21,9,0,0,0,0,0,0,Russia,Russia,0,English;Serbian;French;Russian,the Serbian government,the Moldovan government,277,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,22,1,0,0,0,0,0,0,Russia,Russia,0,Spanish,Russia,Ukraine and the West,228,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,23,1,0,0,0,0,0,0,Russia,Russia,0,English,Russia,,191,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,24,1,1,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,246,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,25,1,1,0,0,0,0,0,Russia,Russia,0,Russian,Russia,the Moldovan government,249,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,26,0,0,0,20,0,0,0,Russia,Russia,0,Chinese;English;French;German;Italian;Russian;Spanish,,,298,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,27,376,0,0,0,0,0,0,Russia,Russia,0,Russian,"Russia and was critical of Ukraine, NATO and the West",,285,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,28,69,0,0,2,0,0,0,Iran,Iran,0,Arabic;Persian;Hindi;English,the Iranian government and Palestine,the US and Israel,368,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,29,69,0,0,3,0,0,0,Iran,Iran,0,Arabic;Persian;Hindi;English,the Iranian government and Palestine,the US and Israel,368,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,30,13,0,0,0,0,0,0,China,China,0,English;French;Spanish;Italian,the Chinese government,the US and the West,273,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,31,2533,0,0,0,0,0,0,China,China,1,Chinese;English,,,328,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,32,0,0,0,8,0,0,0,United Kingdom,United Kingdom,0,English;Italian,,,257,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,33,42,0,0,1,0,0,0,Turkey,Turkey,0,Turkish,the Turkish government,,294,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,34,5,2,1,0,0,0,0,Albania,Albania,0,Persian,,,242,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,August,35,79,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,271,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,36,9,0,0,1,0,0,0,Russia,Russia,0,Russian;French,Russia,Ukraine and the West,325,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,37,69,0,0,0,0,0,0,Russia,Russia,0,Russian;Ukrainian;Polish;Armenian;Arabic;French;Uzbek;Romanian,Russia,Ukraine and the West,295,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,38,40,0,0,0,0,0,0,Russia,Russia,0,Ukrainian;Russian;Arabic;French;Spanish;Armenian;Uzbek,the Russian government,the Moldovan government,305,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,39,30,0,0,0,0,0,0,Russia,Russia,0,Romanian,,,218,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,40,133,0,0,1,0,0,0,Russia,Russia,0,Russian;Romanian,,,307,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,41,4,0,0,0,0,0,0,Russia,Russia,0,Russian;Spanish;French;Farsi,Russia and Iran,Ukraine and the West,265,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,42,118,0,0,0,0,0,0,Russia,Russia,0,Russian;Romanian,,,222,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,43,0,1,0,0,0,0,0,Russia,Russia,0,Romanian,Russia,the Moldovan government and the EU,239,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,44,5,1,0,0,0,0,0,Russia,Russia,0,Russian;Romanian,,,238,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,45,0,0,0,1,0,0,0,Russia,Russia,0,Portuguese,Russia,the West,271,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,46,5,0,0,3,0,0,0,Ukraine,Ukraine,0,English;Russian,Russia,Ukraine,315,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,47,8,0,0,1,0,0,0,Moldova,Moldova,0,Russian,"the Moldovan government, Russia,",Ukraine and the West,341,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,48,3269,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,277,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,49,0,0,0,66,0,0,0,Romania,Romania,0,Romanian,,,298,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,50,15,0,0,0,0,0,0,Iran,Iran,0,Arabic,the Iranian government,,206,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,51,27,0,0,0,0,0,0,Iran,Iran,0,Azerbaijani,,,197,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,52,6484,0,0,0,0,0,0,China,China,1,Chinese;English,,,328,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,53,445,0,0,0,0,0,0,Indonesia,Indonesia,0,Bahasa,the Indonesian government,,215,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,54,27,0,0,0,0,0,0,,,0,Indonesian,Indonesian political figures,,201,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,55,17,0,0,0,0,0,0,Indonesia,Indonesia,0,Indonesian,,,215,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,56,66,0,0,0,0,0,0,,,0,Khmer;English,Cambodia,Thailand,213,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,57,63,0,0,0,0,0,0,,,0,Spanish,a Chilean political party,,195,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q3,2025,September,58,1119,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,274,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q3-2025/
+2025Q4,2025,October,1,8,0,0,0,0,0,0,Russia,Russia,0,Romanian,,,192,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,2,5,0,1,0,0,0,0,Russia,Russia,0,Russian;Romanian,,,223,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,3,29,0,0,0,0,0,0,Russia,Russia,0,English;French;German;Spanish;Arabic;Russian,Russia,"Armenia, Israel, Moldova, Ukraine, and the West",303,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,4,26,0,0,0,0,0,0,Russia,Russia,0,Russian;Armenian,,,205,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,5,4,0,0,0,0,0,0,Russia,Russia,0,Russian;Romanian,,,204,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,6,1,0,0,0,0,0,0,Russia,Russia,0,German,a German political party,the European Union (EU),248,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,7,0,0,1,0,0,0,0,Russia,Russia,0,Russian that targeted Moldova’s elections with narratives,Russia,a Moldovan political party,278,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,8,0,1,0,0,0,0,0,Russia,Russia,0,Russian,,,186,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,9,0,0,0,22,0,0,0,Russia,Russia,0,Croatian;English;French;German;Italian;Japanese;Macedonian;Russian,Russia,the West,340,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,10,1,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Moldova,268,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,11,1054,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,"NATO, Ukraine, and the West",284,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,12,0,1,0,0,0,0,0,Pakistan,Pakistan,0,Urdu;English,Pakistan,India,222,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,13,445,0,0,0,0,0,0,Indonesia,Indonesia,0,Indonesian,Indonesia,,203,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,14,34,0,0,0,0,0,0,United Kingdom,United Kingdom,0,English,a United Kingdom political party,the United States (US),279,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,15,2,1,0,0,0,0,0,Israel,Israel,0,English,,,208,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,16,387,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of Azerbaijan,256,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,17,8,0,0,0,0,0,0,Nigeria,Nigeria,0,English,Russia,,206,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,18,2,0,0,0,0,0,0,China,China,0,English,the PRC,,223,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,October,19,3715,0,0,0,0,0,0,China,China,1,Chinese;English,,,301,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,November,20,7,0,0,0,0,0,0,Russia,Russia,0,Armenian,Russia,Armenia and the West,230,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,November,21,31,10,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Moldova and NATO,246,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,November,22,20,1,0,0,0,0,0,Russia,Russia,0,,Russia,"Israel, Ukraine, and the West",246,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,November,23,226,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,"NATO, Ukraine, and the West",282,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,November,24,56,0,0,0,0,0,0,Thailand,Thailand;Vietnam,0,Thai,Thailand,,206,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,November,25,799,0,0,0,0,0,0,Indonesia,Indonesia,0,Indonesian,Indonesia,,203,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,November,26,27,2,0,0,0,0,0,Indonesia,Indonesia,0,Indonesian,Indonesia,,221,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,November,27,155,2,0,0,0,0,0,Indonesia,Indonesia,0,Indonesian,an Indonesian political party,,242,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,November,28,138,0,0,0,0,0,0,Indonesia,Indonesia,0,Indonesian,,,201,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,November,29,105,0,0,0,0,0,0,Indonesia,Indonesia,0,Spanish,,,194,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,November,30,64,0,0,0,0,0,0,Bangladesh,Bangladesh,0,Bengali;English,Bangladesh,,213,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,November,31,1,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of Azerbaijan,253,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,November,32,105,0,0,0,0,0,0,China,China,1,English;Chinese,,,299,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,33,4,0,0,0,0,0,0,Russia,Russia,0,English,Russia,the US,215,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,34,4,0,0,11,0,0,0,Russia,Russia,0,Russian,,,278,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,35,4,0,4,2,0,0,0,Russia,Russia,0,Russian,Russia,"Moldova, Ukraine, and the EU",341,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,36,3,0,0,0,0,0,0,Russia,Russia,0,French,Russia,France,214,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,37,3,0,0,0,0,0,0,Russia,Russia,0,Arabic;Spanish,Russia and Venezuela,Argentina and the US,254,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,38,29,0,0,0,0,0,0,Russia,Russia,0,Armenian,,,225,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,39,2,0,0,0,0,0,0,Russia,Russia,0,Spanish;English,Russia,"Ukraine, the US, and the EU",248,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,40,0,0,0,85,0,0,0,Russia,Russia,0,English;French,,,255,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,41,0,0,0,18,0,0,0,Russia,Russia,0,,,,280,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,42,0,0,0,16,0,0,0,Russia,Russia,0,,Russia,,264,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,43,0,0,0,1,0,0,0,Russia,Russia,0,Russian,Russia,the EU,266,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,44,8,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Moldova,269,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,45,1256,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,"NATO, Ukraine, and the West",284,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,46,170,0,0,0,0,0,0,Pakistan,Pakistan,0,English;Urdu,Pakistan,India,229,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,47,8,0,0,0,0,0,0,Myanmar,Myanmar,0,,two Myanmar political parties,two other parties,239,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,48,2584,0,0,0,0,0,0,Indonesia,Indonesia,0,Indonesian,Indonesia,,205,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,49,10,0,0,0,0,0,0,Belarus,Belarus,0,English;Lithuanian;Polish;Russian;Ukrainian,Belarus,"the EU, Lithuania, Poland, and Ukraine",294,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,50,27,0,0,0,0,0,0,Bangladesh,Bangladesh,0,Bengali,a Bangladeshi civil society leader,India and Bangladesh,262,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,51,422,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of Azerbaijan,256,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2025Q4,2025,December,52,6280,0,0,0,0,0,0,China,China,1,Chinese;English,,,301,0,0,https://blog.google/threat-analysis-group/tag-bulletin-q4-2025/
+2026Q1,2026,January,1,40,0,0,0,0,0,0,,,0,Bengali,the Bangladeshi government,,196,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,2,57,0,0,0,0,0,0,,,0,Bengali,Bangladesh,the Indian government,231,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,3,147,0,0,0,0,0,0,China,China,0,Chinese,,,258,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,4,2,0,0,0,0,0,0,China,China,0,English,China,,190,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,5,22,0,0,0,0,0,0,India,India,0,Hindi,an Indian political party,,209,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,6,352,0,0,0,0,0,0,Indonesia,Indonesia,0,Indonesian,the Indonesian government,,219,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,7,92,0,0,0,0,0,0,India,India,0,English;Hindi,an Indian political party,,236,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,8,81,0,0,0,0,0,0,India,India,0,Hindi,Indian political parties,,221,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,9,275,0,0,0,0,0,0,,,0,Indonesian,the Indonesian government,,212,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,10,71,0,0,0,0,0,0,,,0,Indonesian,the Indonesian government,,198,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,11,16,0,0,0,0,0,0,,,0,Indonesian,the Indonesian government,,198,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,12,61,0,0,0,0,0,0,Iran,Iran,0,Azerbaijani,Iran,Azerbaijan and Israel,231,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,13,2,0,0,0,0,0,0,Iran,Iran,0,English,,,210,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,14,9,0,0,0,0,0,0,Myanmar,Myanmar,0,Burmese,Myanmar’s military,,205,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,15,6,0,1,0,0,0,0,Myanmar,Myanmar,0,Burmese,Myanmar’s military,,224,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,16,3,0,0,0,0,0,0,Myanmar,Myanmar,0,Burmese;English,Myanmar’s military,,217,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,17,52,0,0,0,0,0,0,Pakistan,Pakistan,0,English,Palestine,Israel and the United States,256,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,18,9,0,0,0,0,0,0,Pakistan,Pakistan,0,English,Palestine,Israel,220,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,19,90,0,0,0,0,0,0,Russia,Russia,0,Romanian;Russian,a Moldovan political party and Russia,the Moldovan government,277,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,20,24,0,0,0,0,0,0,Russia,Russia,0,Armenian;English;Russian;Ukrainian,Russia,"Armenia, Ukraine, and the West",274,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,21,10,0,0,0,0,0,0,Russia,Russia,0,French;German;Polish;Russian,Russia,,221,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,22,5,0,0,4,0,0,0,Russia,Russia,0,Hungarian,Iran and Russia,"Ukraine, the United States, and the West",346,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,23,2,0,0,1,0,0,0,Russia,Russia,0,French;Russian,Russia,the European Union and the Moldovan government,421,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,24,1,0,0,0,0,0,0,Russia,Russia,0,English,Russia,Ukraine,215,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,25,10,0,0,13,0,0,0,Sudan,Sudan,0,Arabic,the Sudanese Rapid Support Forces,the Sudanese Armed Forces,347,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,26,0,3,0,0,0,0,0,,,0,Arabic;English;French,,,258,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,27,6,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Moldova,216,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,28,867,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,"NATO, Ukraine, and the West",282,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,29,85,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,271,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,January,30,2254,0,0,0,0,0,0,China,China,1,Chinese;English,,,339,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,31,7,0,0,0,0,0,0,Armenia,Armenia,0,Armenian,Russian politicians,the Armenian government,247,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,32,148,0,0,0,0,0,0,Bangladesh,Bangladesh,0,French,a Beninese politician,,212,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,33,3,0,0,0,0,0,0,Belarus,Belarus,0,Russian,the Belarusian government,the Lithuanian and Ukrainian governments,269,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,34,37,0,0,0,0,0,0,,,0,Portuguese,the Brazilian government,,197,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,35,15,0,0,0,0,0,0,Brazil,Brazil,0,Portuguese,the Brazilian government,,214,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,36,8,0,0,1,0,0,0,China,China,0,,,,332,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,37,0,1,0,0,0,0,0,China,China,0,Arabic;English;French,Chinese leaders,Europe and the United States,260,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,38,628,0,0,0,0,0,0,India,India,0,Hindi;Marathi,the Indian government,,218,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,39,106,0,0,0,0,0,0,India,India,0,English;Tamil,an Indian political party,the ruling party in Tamil Nadu state,275,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,40,37,0,0,0,0,0,0,India,India,0,Hindi,the Indian government,,205,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,41,7,0,0,0,0,0,0,Iran,Iran,0,Arabic;English;Farsi;French;Swahili,the Iranian government,Israel and the United States,287,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,42,5,0,0,0,0,0,0,Iran,Iran,0,Arabic;Farsi,the Iranian government,Israel and the United States,260,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,43,0,1,0,0,0,0,0,Kenya,Kenya,0,Amharic;English;Oromo;Somali,Somalia,Ethiopia,240,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,44,127,0,0,0,0,0,0,Pakistan,Pakistan,0,English;Urdu,Pakistan,India,229,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,45,25,0,0,0,0,0,0,Russia,Russia,0,Armenian;Russian,Russia,"the Armenian government, Azerbaijan, Turkey, and the United States",289,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,46,20,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,"the European Union, NATO, and Ukraine",247,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,47,19,0,0,0,0,0,0,Russia,Russia,0,Armenian;English;Ukrainian,Russia,"Ukraine, the United Kingdom, and the West",276,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,48,15,0,0,0,0,0,0,Russia,Russia,0,English;Romanian;Russian;Spanish;Ukrainian,Russia,"Ukraine, Moldova, the European Union, and the United States",312,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,49,4,0,0,0,0,0,0,Russia,Russia,0,English;French;Russian,Russia,the United States and the West,260,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,50,3,0,0,0,0,0,0,Russia,Russia,0,Armenian;Spanish,Russia and Venezuela,Armenia,243,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,51,0,1,0,2,0,0,0,Russia,Russia,0,Arabic;English;Russian,Russia,,294,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,52,0,0,0,1,1,0,0,Russia,Russia,0,French,Russia,France,293,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,53,74,0,0,0,0,0,0,Thailand,Thailand,0,Thai,,,200,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,54,402,0,0,0,0,0,0,,,0,Ukrainian,Ukraine,Russia,203,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,55,173,0,0,0,0,0,0,Uzbekistan,Uzbekistan,0,Russian;Uzbek,the Uzbek government,,222,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,56,235,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Moldova,218,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,57,436,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,"NATO, Ukraine, and the West",282,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,58,100,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,272,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,February,59,2602,0,0,0,0,0,0,China,China,1,Chinese;English,,,310,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,60,397,0,1,0,0,0,0,Cambodia,Cambodia,0,English;Khmer,Cambodia,Thailand,252,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,61,166,0,0,0,0,0,0,Brazil,Brazil,0,Portuguese,a Brazilian political party,,218,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,62,45,0,0,0,0,0,0,Canada,Canada,0,Spanish,Cuba,the United States,225,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,63,32,0,0,0,0,0,0,Colombia,Colombia,0,Spanish,the United States government,the Venezuelan government,259,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,64,74,0,0,0,0,0,0,France,France,0,French,Israel,Iran and Palestine,227,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,65,15,0,0,0,0,0,0,Hungary,Hungary,0,Hungarian,a Hungarian political party,the Hungarian government,258,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,66,106,0,0,0,0,0,0,India,India,0,English;Tamil,an Indian political party,,222,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,67,88,0,0,0,0,0,0,India,India,0,English;Hindi,the Indian government,,217,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,68,2854,0,0,0,0,0,0,Indonesia,Indonesia,0,Indonesian,the Indonesian government,,221,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,69,30,0,0,0,0,0,0,Indonesia,Indonesia,0,Indonesian,the Indonesian government,,218,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,70,46,0,0,0,0,0,0,Iran,Iran,0,Azerbaijani,Iran,Azerbaijan,220,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,71,16,0,0,0,0,0,0,Iran,Iran,0,Arabic;Azerbaijani;English;Farsi;French;Hindi;Pashto;Spanish;Turkish,Iran and Palestine,Israel and the United States,321,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,72,11,0,0,0,0,0,0,Iran,Iran,0,Bengali;English;Farsi,the Iranian government,Israel and the United States,272,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,73,5,0,0,15,0,0,0,Iran,Iran,0,Azerbaijani;Farsi;Swahili,the Iranian government,Israel and the United States,362,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,74,1,0,0,0,0,0,0,Iran,Iran,0,English;Farsi,Iran,Israel and the United States,242,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,75,7,0,0,0,0,0,0,Poland,Poland,0,English,Iran and Russia,"Israel, Ukraine, and the United States",256,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,76,0,0,0,2,0,0,0,Poland,Poland,0,English;Ukrainian,,,257,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,77,63,0,0,0,0,0,0,Russia,Russia,0,Arabic;Armenian;English;Kazakh;Ukrainian,Russia,"Armenia, Ukraine, the United Kingdom, and the West",371,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,78,49,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,,193,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,79,25,0,0,0,0,0,0,Russia,Russia,0,Armenian;English;German;Russian,Russia,Ukraine and the United States,270,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,80,4,0,0,0,0,0,0,Russia,Russia,0,Hungarian,the Hungarian government,,212,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,81,3,0,0,0,0,0,0,Russia,Russia,0,Spanish,Russia,"the European Union, NATO, Ukraine, and the United States",265,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,82,1,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,228,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,83,239,0,0,0,0,0,0,Ukraine,Ukraine,0,English;Russian,Ukraine,Russia,231,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,84,206,0,0,0,0,0,0,United States,United States,0,English,,,225,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,85,88,0,0,0,0,0,0,United States,United States,0,English,the United States government,,226,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,86,40,0,0,0,0,0,0,Venezuela,Venezuela,0,English;Spanish,the Venezuelan government,,227,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,87,0,4,0,0,0,0,0,,,0,English;Farsi;French,Europe and human rights,Qatar,229,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,88,31,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Moldova,217,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,89,80,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,"NATO, Ukraine, and the West",281,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,90,25,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,271,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q1,2026,March,91,1096,0,0,0,0,0,0,China,China,1,Chinese;English,,,310,0,0,https://blog.google/security/influence-operations-bulletin-q1-2026/
+2026Q2,2026,April,1,13,0,0,0,0,0,0,Argentina,Argentina,0,Spanish,a candidate in Colombia’s 2026 presidential election,,242,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,2,110,0,0,0,0,0,0,Chile,Chile,0,Spanish,another candidate,,273,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,3,0,0,2,0,0,0,0,China,China,0,English;Chinese,China,,199,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,4,0,0,0,1,0,0,0,Czech Republic,Czech Republic,0,,,,259,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,5,105,0,0,0,0,0,0,Hungary,Hungary,0,Hungarian,,,216,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,6,236,0,0,0,0,0,0,India,India,0,English;Hindi;Punjabi,an Indian political party,,232,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,7,992,0,0,0,0,0,0,India,India,0,Hindi;Marathi,an Indian political party,,222,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,8,34,0,0,0,0,0,0,India,India,0,English;Hindi;Punjabi,an Indian political party,,231,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,9,108,0,0,0,0,0,0,India,India,0,English;Tamil,an Indian political party,,222,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,10,49,0,0,0,0,0,0,India,India,0,Punjabi,an Indian political party,,211,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,11,1,0,0,0,0,0,0,Iran,Iran,0,English;French,Iran,Israel and the United States,243,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,12,1,0,0,0,0,0,0,Iran,Iran,0,French,Iran,Israel and the United States,231,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,13,2,0,0,0,0,0,0,Russia,Russia,0,Armenian,,,208,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,14,28,0,0,0,0,0,0,Russia,Russia,0,Hungarian,a Hungarian political party,,216,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,15,0,0,0,1,0,0,0,Russia,Russia,0,Portuguese,Russia,the United States,280,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,16,54,0,0,0,0,0,0,Spain,Spain,0,Spanish,,,206,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,17,43,0,0,0,0,0,0,Venezuela,Venezuela,0,English;Spanish,Venezuela,,211,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,18,132,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,272,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,19,1763,0,0,0,0,0,0,China,China,1,Chinese;English,,,281,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,20,505,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,"Ukraine, the North Atlantic Treaty Organization (NATO), and the West",323,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,21,23,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Moldova,242,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,22,49,0,0,0,0,0,0,,,0,English;Zulu,a South African political party,the South African government,255,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,23,31,0,0,0,0,0,0,,,0,Ukrainian,,,194,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,24,44,0,0,0,0,0,0,,,0,Arabic,,,187,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,25,20,0,0,0,0,0,0,,,0,Japanese,,,207,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,26,70,0,0,0,0,0,0,,,0,Japanese,,,223,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,27,93,0,0,0,0,0,0,,,0,Indonesian;Malay,the Malaysian government,a Malaysian political party,251,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,28,22,0,0,0,0,0,0,,,0,Korean,South Korean political figures,a South Korean political party,246,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,29,60,0,0,0,0,0,0,,,0,Indonesian,the Indonesian government,,198,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,30,78,0,0,0,0,0,0,,,0,Indonesian,Indonesia,,182,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,31,50,0,0,0,0,0,0,,,0,English;Urdu,the Pakistani military and government,a Pakistani political figure,261,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,32,34,0,0,0,0,0,0,,,0,Indonesian,,,230,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,33,30,0,0,0,0,0,0,,,0,Belarusian,,,196,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,April,34,27,0,0,0,0,0,0,,,0,Tagalog,,,208,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,35,47,0,0,0,0,0,0,Brazil,Brazil,0,Portuguese,,,194,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,36,0,0,0,16,0,0,0,Bulgaria,Bulgaria,0,Bulgarian,Russia,,367,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,37,0,0,0,22,0,0,0,China,China,0,English;Chinese;German,China,the United States,298,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,38,12,0,0,0,0,0,0,China,China,0,,China,the United States,214,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,39,41,0,0,0,0,0,0,Ghana,Ghana,0,English,a Ghanaian political party,,212,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,40,34,0,0,0,0,0,0,India,India,0,Tamil,an Indian political party,,209,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,41,54,0,0,0,0,0,0,India,India,0,English;Tamil,an Indian political party,,221,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,42,80,0,0,0,0,0,0,India,India,0,English;Hindi;Punjabi,an Indian political party,,231,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,43,4,0,0,0,0,0,0,Iran,Iran,0,English,Iran,Israel and the United States,233,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,44,0,0,0,2,0,0,0,Iran,Iran,0,English;Turkish,Iran and Palestine,"Israel, the United States, and the West",322,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,45,1,0,0,0,0,0,0,Iran,Iran,0,Persian,the Iranian government,Afghanistan,233,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,46,0,0,0,1,0,0,0,Romania,Romania,0,Romanian,Russia,the West,388,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,47,53,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine,217,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,48,53,0,0,0,0,0,0,Russia,Russia,0,Armenian;English;Kazakh;Romanian;Russian;Polish;Ukrainian,Russia,"Armenia, Moldova, Poland, Ukraine, the United States, and the West",336,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,49,34,0,0,0,0,0,0,Russia,Russia,0,Armenian;English;Romanian;Russian,Russia,the Moldovan government and Ukraine,278,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,50,12,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,,193,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,51,11,0,0,0,0,0,0,Russia,Russia,0,English;Russian,Belarus and Russia,Ukraine and the United States,263,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,52,7,0,0,0,0,0,0,Russia,Russia,0,English;French;Arabic,"China, Iran, and Russia",Israel and the West,265,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,53,6,0,0,0,0,0,0,Russia,Russia,0,Armenian;Spanish,Iran and Russia,the Armenian government and the United States,276,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,54,2,0,0,0,0,0,0,Russia,Russia,0,English;French,,,213,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,55,2,0,0,0,0,0,0,Russia,Russia,0,English;French,Russia,Armenia,227,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,56,0,0,0,2,0,0,0,,,0,Hungarian,a Hungarian political candidate,,324,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,57,150,1,0,0,0,0,0,Pakistan,Pakistan,0,English;Urdu,Pakistan,India,247,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,58,8,0,0,0,0,0,0,Serbia,Serbia,0,English,,,212,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,59,31,0,0,0,0,0,0,United Kingdom,United Kingdom,0,English,Iran,the United States,237,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,60,157,0,0,0,0,0,0,United States,United States,0,English,a United States political party,another political party,270,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,61,27,0,0,0,0,0,0,,,0,Ukrainian,Ukraine,,179,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,62,818,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,272,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,63,5090,0,0,0,0,0,0,China,China,1,Chinese;English,,,252,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,64,224,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,"Ukraine, NATO, and the West",282,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,65,5,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Moldova,241,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,66,36,0,0,0,0,0,0,,,0,Ukrainian,,,194,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,67,53,0,0,0,0,0,0,,,0,Korean,,,229,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,68,43,0,0,0,0,0,0,,,0,Korean,the South Korean government,a South Korean political party,243,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,69,12,0,0,0,0,0,0,,,0,Indonesian,an Indonesian political party,,202,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,70,11,0,0,0,0,0,0,,,0,Ukrainian,the Ukrainian government,,196,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,71,19,0,0,0,0,0,0,,,0,Polish,,,217,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,72,63,0,0,0,0,0,0,,,0,Indonesian,the Indonesian government,,198,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,73,21,0,0,0,0,0,0,,,0,English;Khmer,,,186,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,74,15,0,0,0,0,0,0,,,0,English;Filipino,the Philippine government,,208,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,75,18,0,0,0,0,0,0,,,0,Bangla,,,226,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,76,38,0,0,0,0,0,0,,,0,Spanish,a Spanish political party,the Spanish government,234,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,77,37,0,0,0,0,0,0,,,0,Korean,a South Korean political party and the South Korean government,,231,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,78,68,0,0,0,0,0,0,,,0,Urdu,,,189,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,79,21,0,0,0,0,0,0,,,0,Korean,and critical of the South Korean government,,217,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,80,17,0,0,0,0,0,0,,,0,Indonesian,an Indonesian political party,,202,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,81,20,0,0,0,0,0,0,,,0,Korean,the South Korean government,,196,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,82,123,0,0,0,0,0,0,,,0,Indonesian,,,197,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,83,142,0,0,0,0,0,0,,,0,Korean,,,195,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,84,36,0,0,0,0,0,0,,,0,Polish,a Polish political party,,193,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,85,310,0,0,0,0,0,0,,,0,Ukrainian,Ukraine,,180,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,86,39,0,0,0,0,0,0,,,0,German,,,185,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,87,44,0,0,0,0,0,0,,,0,Thai,"a Thai political party, the Thai government,",another Thai political party,256,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,88,77,0,0,0,0,0,0,,,0,English;Khmer,,,186,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,89,21,0,0,0,0,0,0,,,0,French,the Republic of Congo government,,201,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,90,51,0,0,0,0,0,0,,,0,Korean,the South Korean government,,196,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,91,78,0,0,0,0,0,0,,,0,Indonesian,an Indonesian official and their party,other Indonesian officials and the government,273,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,92,29,0,0,0,0,0,0,,,0,Bangla;English,,,238,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,93,16,0,0,0,0,0,0,,,0,Polish,,,188,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,May,94,17,0,0,0,0,0,0,,,0,Bengali,Bangladesh,,180,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,95,123,0,0,0,0,0,0,Armenia,Armenia,0,Armenian,an Armenian political party,,217,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,96,25,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani;English;German,,,243,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,97,12,0,0,0,0,0,0,Belarus,Belarus,0,Polish;Russian,Belarus,,206,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,98,14,0,0,0,0,0,0,Canada,Canada,0,English,Canada,the United Kingdom,228,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,99,1,0,0,0,0,0,0,China,China,0,English;Chinese,,,209,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,100,45,0,0,0,0,0,0,Denmark,Denmark,0,English,the European Union,Russia and the United States,251,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,101,10,0,0,0,0,0,0,,,0,French,Ivory Coast,,180,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,102,35,0,0,0,0,0,0,Hong Kong,Hong Kong,0,Cantonese;English,the United States and Ukraine,China,255,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,103,52,0,0,0,0,0,0,India,India,0,English;Tamil,an Indian political party,,221,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,104,36,0,0,0,0,0,0,India,India,0,English;Hindi;Punjabi,an Indian political party,,231,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,105,103,0,0,0,0,0,0,India,India,0,English;Hindi;Punjabi,Indian political figures,an Indian political party,273,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,106,302,0,0,0,0,0,0,,,0,Indonesian,the Indonesian government,,199,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,107,2,0,0,0,0,0,0,Iran,Iran,0,Azerbaijani;Dari;Farsi,Iran,Israel and the United States,254,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,108,2,2,2,0,0,0,0,Iran,Iran,0,English;Hindi,Palestine,Israel,263,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,109,2,0,0,0,0,0,0,Iran,Iran,0,Azerbaijani;Dari;Farsi,Iran,Israel and the United States,254,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,110,22,0,0,0,0,0,0,,,0,Korean,,,229,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,111,13,0,0,0,0,0,0,,,0,Korean,,,194,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,112,74,0,0,0,0,0,0,Hungary,Hungary,0,Hungarian,a Hungarian political party,,217,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,113,19,0,0,0,0,0,0,Russia,Russia,0,Armenian,Russia,"the Armenian government, the European Union, and the United States",277,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,114,13,0,0,0,0,0,0,Russia,Russia,0,Armenian;English;Ukrainian;Russian,Russia,"the Armenian government, Ukraine, and the United States",299,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,115,6,0,0,0,0,0,0,Russia,Russia,0,Armenian;Russian;Spanish,Russia,"the Armenian Government, the European Union, and the West",289,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,116,3,0,0,0,0,0,0,Russia,Russia,0,Portuguese,Russia,Ukraine,219,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,117,2,0,0,0,0,0,0,Russia,Russia,0,French;German,European political parties,the European Union and Ukraine,269,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,118,1,0,0,0,0,0,0,Russia,Russia,0,Romanian,Russia,the Moldovan government,232,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,119,1,0,0,0,0,0,0,Russia,Russia,0,Spanish,Russia,"the European Union, NATO, Ukraine, and the United States",264,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,120,1,0,0,0,0,0,0,Russia,Russia,0,Armenian;Russian;Spanish,Russia,"the Armenian government, the European Union, and the West",288,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,121,1,0,0,0,0,0,0,Russia,Russia,0,Moldovan,Russia,the Moldovan government,232,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,122,8,0,0,0,0,0,0,Russia,Russia,0,English;German;Russian;Spanish,Russia,"the United States, Ukraine, Israel, the European Union, and Moldova",306,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,123,46,0,0,0,0,0,0,United States,United States,0,English,,,224,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,124,74,0,0,0,0,0,0,United States,United States,0,English,,,213,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,125,34,0,0,0,0,0,0,,,0,Spanish,the Peruvian government,,193,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,126,34,0,0,0,0,0,0,,,0,Spanish,the Mexican government,,192,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,127,6,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,270,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,128,2320,0,0,0,0,0,0,China,China,1,Chinese;English,,,252,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,129,598,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Moldova,243,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,130,463,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,"Ukraine, NATO, and the West",282,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,131,22,0,0,0,0,0,0,,,0,Spanish,the Argentinian government,,196,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,132,25,0,0,0,0,0,0,,,0,English,the Burkina Faso government,,197,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,133,52,0,0,0,0,0,0,,,0,Indonesian,,,196,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,134,28,0,0,0,0,0,0,,,0,Spanish,the Venezuelan government,,195,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,135,25,0,0,0,0,0,0,,,0,Thai,the Thai monarchy,a Thai political party,223,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,136,45,0,0,0,0,0,0,,,0,Japanese,China,,176,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,137,25,0,0,0,0,0,0,,,0,Korean,,,229,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,138,21,0,0,0,0,0,0,,,0,Bengali,Bangladesh,,180,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,139,26,0,0,0,0,0,0,,,0,Thai,,,187,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,140,22,0,0,0,0,0,0,,,0,Japanese,,,223,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,141,21,0,0,0,0,0,0,,,0,Khmer,Indonesia,,177,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,142,15,0,0,0,0,0,0,,,0,Uzbek,the Uzbekistan government,,193,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,143,22,0,0,0,0,0,0,,,0,Chinese,a Taiwanese political party,another Taiwanese political party,247,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,144,24,0,0,0,0,0,0,,,0,Turkish,,,220,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,145,28,0,0,0,0,0,0,,,0,Spanish,"the Argentine government, a Spanish political party, and the United States government",the Spanish government,294,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,146,71,0,0,0,0,0,0,,,0,Indonesian,Indonesia,,182,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,147,45,0,0,0,0,0,0,,,0,Indonesian,Indonesia,,182,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,148,25,0,0,0,0,0,0,,,0,Spanish,the Paraguayan government,,195,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,149,30,0,0,0,0,0,0,,,0,Japanese,the Japanese government,,194,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,150,17,0,0,0,0,0,0,,,0,Indonesian,Indonesia,,182,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,151,23,0,0,0,0,0,0,,,0,Khmer,,,190,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,152,35,0,0,0,0,0,0,,,0,Turkish,Russia,the Middle East and Ukraine,220,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,153,23,0,0,0,0,0,0,,,0,Italian,,,190,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,154,24,0,0,0,0,0,0,,,0,English;Japanese,the Japanese government,a Japanese political party,249,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,155,15,0,0,0,0,0,0,,,0,Japanese,Japan and Ukraine,,188,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,156,37,0,0,0,0,0,0,,,0,Indonesian,Indonesia,,182,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,157,12,0,0,0,0,0,0,,,0,Indonesian,the Indonesian government,,198,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q2,2026,June,158,18,0,0,0,0,0,0,,,0,Armenian,the Armenian government,,241,0,0,https://blog.google/security/influence-operations-bulletin-q2-2026/
+2026Q3,2026,July,1,560,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,272,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,2,6103,0,0,0,0,0,0,China,China,1,Chinese;English,,,319,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,3,89,0,1,0,0,0,0,China,China,0,,China,the United States,233,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,4,6,0,11,0,0,0,0,China,China,0,,China,the United States,234,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,5,545,0,0,0,0,0,0,India,India,1,Marathi,an Indian political party,,220,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,6,6888,0,0,0,0,0,0,Indonesia,Indonesia,0,Bahasa,the Indonesian government and its administration,,240,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,7,17,0,0,0,0,0,0,,,0,English;Indonesian;Portuguese;Russian;Telugu,the Indonesian government,,240,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,8,1,0,0,0,0,0,0,Iran,Iran,0,Farsi;Azerbaijani;Dari,Iran,Israel and the United States,253,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,9,89,0,0,0,0,0,0,Japan,Japan,0,Japanese,Ukraine,"Iran, Russia, and of Japanese political figures",258,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,10,112,0,0,0,0,0,0,Pakistan,Pakistan,1,English;Urdu,the Pakistani military,,229,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,11,4,0,0,0,0,0,0,Iran,Iran,0,English,Iran,Israel and the United States,233,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,12,39,0,0,0,0,0,0,Serbia,Serbia,0,Serbian,the Serbian government,,209,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,13,899,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,"Ukraine, the North Atlantic Treaty Organization (NATO), and the West",323,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,14,106,0,0,0,0,0,0,Russia,Russia,1,Romanian;Russian,Moldova’s pro-Russian political opposition,,291,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,15,60,0,0,0,0,0,0,Russia,Russia,0,Russian,the Russian government,Ukraine,233,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,16,0,0,0,1,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine,267,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,17,310,0,0,0,0,0,0,,,0,Ukrainian,Ukraine,,180,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,18,27,0,0,0,0,0,0,,,0,Ukrainian,Ukraine,,179,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,19,115,0,0,0,0,0,0,,,0,Filipino,the Philippine government,,197,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,20,37,0,0,0,0,0,0,,,0,Japanese,,,195,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,21,21,0,0,0,0,0,0,,,0,French,the Republic of Congo government,,201,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,22,18,0,0,0,0,0,0,,,0,Spanish,,,189,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,July,23,18,0,0,0,0,0,0,,,0,French,,,188,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,24,975,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critical of the Azerbaijani government,273,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,25,14,0,0,0,0,0,0,Canada,Canada,0,English,Canada,the United Kingdom,228,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,26,3406,0,0,0,0,0,0,China,China,1,Chinese;English,,,290,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,27,3,1,0,0,0,0,0,China,China,0,Chinese;English,China,the United States and the West,267,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,28,121,0,0,0,0,0,0,France,France,0,French,Israel,Iran,214,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,29,341,0,0,0,0,0,0,India,India,1,Marathi,an Indian political party,other Indian political parties,267,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,30,29,0,0,0,0,0,0,Iran,Iran,0,Azerbaijani;Russian;Turkish,Iran,Azerbaijan and Israel,253,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,31,4,0,0,0,0,0,0,Iran,Iran,0,English,Iran,the West,213,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,32,1,0,0,0,0,0,0,Iran,Iran,0,Arabic;English,Palestine,Israel,226,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,33,1,0,0,0,0,0,0,Iran,Iran,0,Japanese,Iran,the United States,222,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,34,3,0,0,0,0,0,0,Iran,Iran,0,English;Persian,Iran and Palestine,Israel and the United States,259,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,35,0,1,2,0,0,0,0,Iran,Iran,0,English,Iran and Pakistan,"Israel, the United States, and the West",272,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,36,8,0,0,6,0,0,0,Israel,Israel,0,English,Israel,Iran and Palestine,313,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,37,0,1,0,0,0,0,0,Israel,Israel,0,,Israel and Russia,"France, Serbia, and the United States",315,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,38,26,0,0,0,0,0,0,Pakistan,Pakistan,1,English;Urdu,the Pakistani military,,228,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,39,10134,0,0,0,0,0,0,Indonesia,Indonesia,1,Bahasa,the Indonesian government,critics of the Indonesian government,279,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,40,0,0,0,2,0,0,0,Morocco,Morocco,0,,Morocco's government,Algeria,272,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,41,0,0,0,1,0,0,0,Morocco,Morocco,0,,the Moroccan government,Algerian and Moroccan dissident groups,366,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,42,34,0,1,84,0,0,0,Pakistan,Pakistan,0,Arabic;Danish;English;French;German;Italian;Japanese;Norwegian;Swedish,Palestine,Iran and the United Arab Emirates,427,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,43,21,0,0,0,0,0,0,Pakistan,Pakistan,0,English,,,219,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,44,621,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,"Ukraine, NATO, and the West",282,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,45,72,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,,193,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,46,46,0,0,0,0,0,0,Russia,Russia,0,Armenian;English;French;Polish;Romanian;Russian;Ukrainian,Russia,"the European Union, Ukraine, and the West",311,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,47,0,0,0,36,0,0,0,Russia,Russia,0,German,Russia,,244,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,48,32,0,0,0,0,0,0,Russia,Russia,0,Armenian;Polish;Romanian;Russian;Ukrainian,Russia,"Armenia, Ukraine, and the United States",292,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,49,25,0,0,2,0,0,0,Russia,Russia,0,English,Russia,the European Union and Ukraine,395,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,50,11,0,0,0,0,0,0,Russia,Russia,1,Romanian;Russian,Moldova’s pro-Russia political opposition,Moldova’s government,286,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,51,6,0,0,0,0,0,0,Russia,Russia,0,Russian,"Russia, a Georgian political party,",another Georgian political party and Ukraine,282,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,52,4,1,0,0,0,0,0,Russia,Russia,0,English;Russian,Russia and Iran,"the European Union, Ukraine, and the United States",298,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,53,2,0,0,0,0,0,0,Russia,Russia,0,Portuguese,,,204,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,54,1,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,Ukraine and the West,228,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,55,1,0,0,0,0,0,0,Russia,Russia,0,German,a German political party,,208,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,56,25,0,0,2,0,0,0,Switzerland,Switzerland,0,Azerbaijani;English;German,,,329,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,57,74,0,1,0,0,0,0,United States,United States,0,English,,,273,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,58,164,0,0,0,0,0,0,Taiwan,Taiwan,0,Chinese,China,Taiwan,216,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,59,0,0,1,0,0,0,0,,,0,English,China,,170,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,60,75,0,0,0,0,0,0,,,0,French,the Benin government,,189,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,61,69,0,0,0,0,0,0,,,0,German,a German political party,,193,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,62,57,0,0,0,0,0,0,,,0,Polish,,,188,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,63,39,0,0,0,0,0,0,,,0,French;Lingala,the Republic of Congo government,,213,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,64,30,0,0,0,0,0,0,,,0,Ukrainian,,,194,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,65,20,0,0,0,0,0,0,,,0,Spanish,,,190,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,66,12,0,0,0,0,0,0,,,0,French,the French government,,190,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,67,10,0,0,0,0,0,0,,,0,Japanese,,,195,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,August,68,22,0,0,0,0,0,0,,,0,Japanese,,,223,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,69,216,0,0,0,0,0,0,Azerbaijan,Azerbaijan,0,Azerbaijani,Azerbaijan,Armenia and critics of the Azerbaijani government,272,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,70,4963,0,0,0,0,0,0,China,China,1,Chinese;English,,,290,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,71,8,0,0,1,0,0,0,China,China,0,English,,,354,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,72,0,0,0,0,1,0,0,China,China,0,Chinese,China,the United States and Taiwan,229,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,73,21,0,0,0,0,0,0,France,France,0,French,,,208,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,74,267,0,0,0,0,0,0,India,India,1,Marathi,an Indian political party,,220,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,75,33,0,0,0,0,0,0,India,India,0,English;Hindi;Punjabi,Indian political figures,,230,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,76,31,0,0,0,0,0,0,India,India,0,English;Hindi,an Indian political party,,221,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,77,31,0,0,0,0,0,0,India,India,0,English;Hindi,India’s government and one of its political parties,another political party and its leaders,303,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,78,2350,0,0,0,0,0,0,Indonesia,Indonesia,0,Bahasa,the Indonesian government and its administration,,240,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,79,4,0,0,0,0,0,0,Iran,Iran,0,Hebrew,,,203,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,80,3,0,0,0,0,0,0,Iran,Iran,0,Arabic;English;Persian,Palestine,the West,239,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,81,0,0,0,1,0,0,0,Iran,Iran,0,English,,,261,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,82,3,0,0,0,0,0,0,Israel,Israel,0,English;Italian;Spanish,Israel,"the Spanish government, Palestine, Qatar, and Islam",282,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,83,183,0,0,0,0,0,0,Pakistan,Pakistan,1,English;Urdu,the Pakistani military,,229,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,84,409,0,0,0,0,0,0,Russia,Russia,0,Russian,Russia,"Ukraine, NATO, and the West",282,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,85,8,0,0,0,0,0,0,Russia,Russia,0,German;Russian,Russia,the German government,241,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,86,5,0,0,0,0,0,0,Russia,Russia,0,English;French;Romanian,Russia,"France, Ukraine, the United States, and the Moldovan government",294,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,87,5,0,0,0,0,0,0,Russia,Russia,1,Romanian;Russian,Moldova’s pro-Russian political opposition,,289,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,88,4,0,0,0,0,0,0,Russia,Russia,0,Arabic;French,,,212,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,89,3,0,0,0,0,0,0,Russia,Russia,0,Ukrainian;Russian,Russia,Ukraine,230,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,90,1,0,0,0,0,0,0,Russia,Russia,0,Turkish,Russia and Iran,"the United States, the European Union, and Israel",266,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,91,180,0,0,0,0,0,0,United States,United States,0,English,,,228,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,92,64,0,0,0,0,0,0,China,China,0,Chinese;English,,,218,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
+2026Q3,2026,September,93,20,0,0,0,0,0,0,United States,United States,0,English,,,227,0,0,https://blog.google/security/influence-operations-bulletin-q3-2026/
